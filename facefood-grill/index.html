@@ -8,82 +8,83 @@
 <meta name="description" content="FaceFood Grill på Linnaeus väg 25, Umeå universitet. Falafel, kebab och kyckling. Öppet vardagar 11–18.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
 <style>
-  :root{--bla:#2563eb;--bla2:#1d4ed8;--ljus:#eef4ff;--mint:#a7f3d0;--rosa:#fbcfe8;--gul:#fde68a;--text:#1e293b;--mjuk:#64748b;--linje:#dbe4f5}
+  :root{--gron:#1f3b2c;--gron2:#2b5240;--tomat:#e4572e;--senap:#f2b134;--kram:#fbf3e4;--tavla:#232a26;--text:#231f1c;--mjuk:#6f665c;--linje:#e6d8bf}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:Nunito,system-ui,sans-serif;background:var(--ljus);color:var(--text);line-height:1.6}
-  h1,h2,h3,.logo{font-weight:900}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--kram);color:var(--text);line-height:1.6}
+  h1,h2,h3,.logo{font-family:Oswald,"Arial Narrow",Impact,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+  .hand{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600}
   a{color:inherit}
-  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
   .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
 
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
-  .logo{font-size:24px;text-decoration:none;background:#fff;padding:8px 16px;border-radius:999px;box-shadow:0 4px 14px -8px rgba(37,99,235,.5)}
-  .logo span{color:var(--bla)}
-  nav a{text-decoration:none;margin-left:18px;font-weight:700;color:var(--mjuk)}
-  nav a:hover{color:var(--bla)}
+  header.top{background:var(--gron);color:#fff;border-bottom:4px solid var(--tomat)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-size:28px;text-decoration:none}
+  .logo span{color:var(--senap)}
+  nav a{text-decoration:none;margin-left:20px;font-weight:600;color:#e6efe9}
+  nav a:hover{color:var(--senap)}
   @media(max-width:640px){nav .dold-mobil{display:none}}
 
-  .hero{padding:40px 0 70px}
-  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center}
-  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
-  .pill{display:inline-block;background:var(--mint);color:#065f46;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:14px}
-  .hero h1{font-size:clamp(40px,7vw,66px);line-height:1.05}
-  .hero h1 em{font-style:normal;color:var(--bla);background:linear-gradient(transparent 62%,var(--gul) 62%)}
-  .lead{font-size:18px;color:var(--mjuk);margin-top:16px;max-width:500px}
-  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:16px;font-weight:800;text-decoration:none}
-  .knapp.primar{background:var(--bla);color:#fff;box-shadow:0 10px 20px -10px var(--bla)}
-  .knapp.primar:hover{background:var(--bla2)}
-  .knapp.sekundar{background:#fff;color:var(--bla)}
-  .lunchkort{background:#fff;border-radius:28px;padding:28px;box-shadow:0 24px 50px -30px rgba(30,41,59,.45)}
-  .lunchkort h3{font-size:14px;text-transform:uppercase;letter-spacing:2px;color:var(--mjuk);margin-bottom:12px}
-  .lunchkort .rad{display:flex;justify-content:space-between;padding:10px 0;border-bottom:2px dashed var(--linje);font-weight:700}
-  .lunchkort .rad:last-of-type{border-bottom:0}
-  .betygrad{display:flex;align-items:center;gap:10px;margin-top:14px;background:var(--ljus);border-radius:16px;padding:12px 16px}
-  .betygrad b{font-size:30px;color:var(--bla)}
-  .stjarnor{color:#f59e0b;letter-spacing:1px}
-  .idag{margin-top:14px;font-weight:700}
-  .prick{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  .hero{background:var(--gron);color:#fff;padding:60px 0 80px;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--gron2)}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+  @media(max-width:800px){.hero .wrap{grid-template-columns:1fr}}
+  .hero .hand{font-size:24px;color:var(--senap)}
+  .hero h1{font-size:clamp(44px,8vw,84px);line-height:1;margin:6px 0 16px}
+  .hero h1 em{font-style:normal;color:var(--tomat)}
+  .lead{font-size:18px;color:#d6e3db;max-width:520px}
+  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:6px;font-weight:800;text-decoration:none;text-transform:uppercase;letter-spacing:.5px}
+  .knapp.primar{background:var(--tomat);color:#fff}
+  .knapp.primar:hover{background:#c8461f}
+  .knapp.sekundar{border:2px solid #fff;color:#fff}
+  .idag{margin-top:18px;color:#d6e3db}
+  .idag b{color:#fff}
+  .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  .skylt{background:var(--kram);color:var(--text);border-radius:8px;padding:26px;transform:rotate(-2deg);box-shadow:0 20px 40px -20px rgba(0,0,0,.6);border:3px dashed var(--tomat)}
+  .skylt .hand{font-size:22px;color:var(--tomat)}
+  .skylt .tal{font-family:Oswald,Impact,sans-serif;font-size:64px;line-height:1;font-weight:700;color:var(--gron)}
+  .stjarnor{color:var(--senap);letter-spacing:2px}
+  .skylt p{color:var(--mjuk)}
 
-  section{padding:60px 0}
-  h2{font-size:clamp(30px,5vw,42px)}
-  .under{color:var(--mjuk);margin:4px 0 28px;font-size:17px}
+  section{padding:66px 0}
+  h2{font-size:clamp(32px,5vw,48px);color:var(--gron)}
+  .under{color:var(--mjuk);margin:4px 0 30px;font-size:17px}
 
-  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-  .ratt{border-radius:24px;padding:26px}
-  .ratt:nth-child(1){background:var(--mint)}
-  .ratt:nth-child(2){background:var(--rosa)}
-  .ratt:nth-child(3){background:var(--gul)}
-  .ratt .tag{display:inline-block;background:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.6px}
-  .ratt h3{font-size:24px;margin:10px 0 4px}
-  .ratt p{color:#334155}
-  .ratt .pris{margin-top:12px;font-weight:800}
+  .tavla{background:var(--tavla);color:#f1ede4;border-radius:10px;padding:34px 38px;border:10px solid #6b4a2f;box-shadow:inset 0 0 60px rgba(0,0,0,.5)}
+  .tavla .hand.rubrik{font-size:32px;color:var(--senap);text-align:center;margin-bottom:10px}
+  .menylista{list-style:none}
+  .menylista li{padding:16px 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+  .menylista li:last-child{border-bottom:0}
+  .menylista .rad1{display:flex;align-items:baseline;gap:10px}
+  .menylista .namn{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;font-size:24px;font-weight:700}
+  .menylista .linje{flex:1;border-bottom:2px dotted rgba(255,255,255,.35);transform:translateY(-6px)}
+  .menylista .pris{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:18px;color:var(--senap);white-space:nowrap}
+  .menylista p{color:#c9c3b6;margin-top:2px}
   .not{margin-top:16px;font-size:14px;color:var(--mjuk)}
 
-  .tva{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:24px}
   @media(max-width:760px){.tva{grid-template-columns:1fr}}
-  .ruta{background:#fff;border-radius:28px;padding:28px}
+  .ruta{background:#fff;border-radius:10px;padding:28px;border-top:6px solid var(--gron)}
   table.tider{width:100%;border-collapse:collapse}
-  table.tider td{padding:10px 0;border-bottom:2px dashed var(--linje);font-weight:700}
-  table.tider td:last-child{text-align:right}
-  table.tider tr.nu td{color:var(--bla)}
+  table.tider td{padding:10px 0;border-bottom:1px solid var(--linje)}
+  table.tider td:last-child{text-align:right;font-weight:700}
+  table.tider tr.nu td{color:var(--tomat);font-weight:800}
   .info-kort .rad{display:flex;gap:12px;padding:10px 0}
   .ikon{width:24px}
   .info-kort small{display:block;color:var(--mjuk);font-size:13px}
-  .info-kort a{color:var(--bla);font-weight:800;text-decoration:none}
+  .info-kort a{color:var(--tomat);font-weight:800;text-decoration:none}
 
-  .omdomen{display:flex;flex-direction:column;gap:16px;max-width:680px}
-  blockquote{background:#fff;border-radius:22px 22px 22px 6px;padding:18px 22px;font-size:17px;max-width:520px;box-shadow:0 8px 20px -14px rgba(30,41,59,.4)}
-  blockquote:nth-child(even){align-self:flex-end;background:var(--bla);color:#fff;border-radius:22px 22px 6px 22px}
-  blockquote:nth-child(even) cite{color:#c7d7fe}
-  blockquote .stjarnor{display:block;font-size:14px;margin-bottom:4px}
-  blockquote cite{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--mjuk)}
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  blockquote{background:#fff;padding:26px;border-radius:10px;border-left:6px solid var(--tomat);font-size:17px}
+  blockquote .stjarnor{display:block;margin-bottom:8px}
+  blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:13px;color:var(--mjuk)}
 
-  footer{padding:30px 0 40px;color:var(--mjuk);font-size:14px;text-align:center}
-  footer b{color:var(--text)}
+  footer{background:var(--gron);color:#cfdcd4;padding:30px 0;text-align:center;font-size:14px}
+  footer b{color:#fff}
   .ring-flyt{display:none}
   @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20}footer{padding-bottom:90px}}
 </style>
@@ -101,21 +102,20 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="pill">Mitt på campus</span>
+      <span class="hand">Grill · Kebab · Falafel</span>
       <h1>Campusets bästa <em>falafel</em></h1>
       <p class="lead">Kebab, kyckling och falafel mitt på Umeå universitet. Prisvärd och mättande lunch, med pommes till allt.</p>
       <div class="knappar">
       <a class="knapp primar" href="https://www.google.com/maps/search/?api=1&query=FaceFood%20Grill%20Linnaeus%20v%C3%A4g%2025%20907%2036%20Ume%C3%A5" target="_blank" rel="noopener">Hitta hit</a>
       <a class="knapp sekundar" href="#meny">Se menyn</a>
       </div>
-    </div>
-    <div class="lunchkort">
-      <h3>Dagens info</h3>
-      <div class="rad"><span>Vardagar</span><span>11–18</span></div>
-      <div class="rad"><span>Helger</span><span>Stängt</span></div>
-      <div class="rad"><span>Var</span><span>Linnaeus väg 25</span></div>
       <p class="idag" id="idag"></p>
-      <div class="betygrad"><b>4,5</b><span><span class="stjarnor">★★★★★</span><br>80 omdömen på Google</span></div>
+    </div>
+    <div class="skylt">
+      <span class="hand">Gästernas betyg</span>
+      <div class="tal">4,5</div>
+      <span class="stjarnor">★★★★★</span>
+      <p>80 omdömen på Google</p>
     </div>
   </div>
 </section>
@@ -124,25 +124,13 @@
   <div class="wrap">
     <h2>Det här är vi kända för</h2>
     <p class="under">Det våra gäster återkommer för.</p>
-    <div class="meny">
-      <div class="ratt">
-        <span class="tag">Specialitet</span>
-        <h3>Falafel</h3>
-        <p>Falafelrulle och falafeltallrik som gästerna kallar de bästa de har smakat.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Favorit</span>
-        <h3>Kebab och kyckling</h3>
-        <p>Rullar och tallrikar med rejäla portioner.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Lunch</span>
-        <h3>Studentlunch</h3>
-        <p>Prisvärt och mättande, mitt på campus.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
+    <div class="tavla">
+      <div class="hand rubrik">Dagens meny</div>
+      <ul class="menylista">
+        <li><div class="rad1"><span class="namn">Falafel</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Falafelrulle och falafeltallrik som gästerna kallar de bästa de har smakat.</p></li>
+        <li><div class="rad1"><span class="namn">Kebab och kyckling</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Rullar och tallrikar med rejäla portioner.</p></li>
+        <li><div class="rad1"><span class="namn">Studentlunch</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Prisvärt och mättande, mitt på campus.</p></li>
+      </ul>
     </div>
     <p class="not">I det färdiga förslaget fylls hela menyn och alla priser i.</p>
   </div>
