@@ -6,101 +6,89 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Baloo Grillen – kebab, grill och pizza i Ålidhems centrum, Umeå (förslag)</title>
 <meta name="description" content="Baloo Grillen i Ålidhems centrum, Umeå. Kebabtallrik, grillmat och pizza. Öppet till 03 på fredagar och lördagar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --kol:#052e16; --kol2:#14532d; --glod:#16a34a; --glod2:#15803d;
-    --gradde:#f0fdf4; --text:#1c1917; --mjuk:#78716c; --linje:#e7e5e4;
-  }
+  :root{--svart:#0a0a0a;--svart2:#171717;--gul:#facc15;--gron:#22c55e;--gra:#a3a3a3;--linje:#262626}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.55}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--svart);color:#fafafa;line-height:1.55}
+  h1,h2,h3,.logo,.nr,.stamp{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.5px;font-weight:400}
   a{color:inherit}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
   .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
-  .forslag b{font-weight:700}
 
-  header.top{position:sticky;top:0;z-index:10;background:var(--kol);color:#fff}
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .logo{font-weight:800;font-size:20px;letter-spacing:.3px;text-decoration:none}
-  .logo span{color:var(--glod)}
-  nav a{color:#d6d3d1;text-decoration:none;margin-left:22px;font-size:15px}
-  nav a:hover{color:#fff}
+  header.top{background:var(--gul);color:var(--svart)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+  .logo{font-size:26px;text-decoration:none}
+  .logo span{color:var(--svart);-webkit-text-stroke:0;opacity:.6}
+  nav a{text-decoration:none;margin-left:20px;font-weight:700;font-size:14px;text-transform:uppercase}
   @media(max-width:640px){nav .dold-mobil{display:none}}
 
-  .hero{background:radial-gradient(1200px 500px at 80% -10%,#166534 0%,transparent 60%),var(--kol);color:#fff;padding:72px 0 80px}
-  .hero .betyg{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;font-size:14px}
-  .stjarnor{color:#fbbf24;letter-spacing:1px}
-  .hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:18px 0 14px;font-weight:800}
-  .hero h1 em{font-style:normal;color:var(--glod)}
-  .hero p.lead{font-size:clamp(17px,2.4vw,20px);color:#d6d3d1;max-width:560px}
+  .hero{position:relative;padding:70px 0 90px;overflow:hidden;border-bottom:4px solid var(--gul)}
+  .hero h1{font-size:clamp(48px,10vw,112px);line-height:.95;max-width:820px}
+  .hero h1 em{font-style:normal;color:var(--gul);display:block}
+  .lead{color:var(--gra);font-size:18px;max-width:520px;margin-top:22px}
+  .betyg{display:inline-block;border:1px solid var(--linje);padding:6px 12px;font-size:14px;margin-bottom:20px}
+  .stjarnor{color:var(--gul);letter-spacing:1px}
+  .stamp{position:absolute;right:6%;top:60px;width:170px;height:170px;border-radius:50%;background:var(--gron);color:var(--svart);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(12deg);font-size:22px;line-height:1.05;box-shadow:0 0 0 6px var(--svart),0 0 0 9px var(--gron)}
+  .stamp b{font-size:46px;font-weight:400}
+  @media(min-width:1101px){.hero h1{padding-right:200px}}
+  @media(max-width:1100px){.stamp{position:static;transform:rotate(-4deg);margin-top:30px;width:140px;height:140px;font-size:18px}.stamp b{font-size:36px}}
   .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
-  .knapp.primar{background:var(--glod);color:#fff}
-  .knapp.primar:hover{background:var(--glod2)}
-  .knapp.sekundar{border:1.5px solid rgba(255,255,255,.35);color:#fff}
-  .knapp.sekundar:hover{border-color:#fff}
-  .idag{margin-top:22px;font-size:15px;color:#a8a29e}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:15px;letter-spacing:.5px}
+  .knapp.primar{background:var(--gul);color:var(--svart)}
+  .knapp.primar:hover{background:#fde047}
+  .knapp.sekundar{border:2px solid #fafafa}
+  .idag{margin-top:20px;color:var(--gra)}
   .idag b{color:#fff}
   .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
 
-  section{padding:72px 0}
-  h2{font-size:clamp(26px,4vw,36px);font-weight:800;margin-bottom:8px}
-  .under{color:var(--mjuk);margin-bottom:32px;font-size:17px}
+  section{padding:76px 0}
+  h2{font-size:clamp(34px,6vw,58px);line-height:1}
+  .under{color:var(--gra);margin:10px 0 36px}
 
-  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  .ratt{border:1px solid var(--linje);border-radius:14px;padding:24px;background:#fff}
-  .ratt .tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--glod2);background:var(--gradde);padding:4px 10px;border-radius:999px;margin-bottom:12px}
-  .ratt h3{font-size:21px;margin-bottom:6px}
-  .ratt p{color:var(--mjuk)}
-  .ratt .pris{margin-top:14px;font-weight:700;color:var(--mjuk);font-size:15px}
-  .not{margin-top:18px;font-size:14px;color:var(--mjuk)}
+  .nr-lista{display:grid;gap:0}
+  .nr-ratt{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--linje);align-items:start}
+  .nr-ratt:last-child{border-bottom:1px solid var(--linje)}
+  .nr{font-size:64px;line-height:.9;color:var(--gul)}
+  .nr-ratt h3{font-size:32px;line-height:1}
+  .nr-ratt p{color:var(--gra);margin-top:6px}
+  .nr-ratt .pris{color:var(--gron);font-weight:700;margin-top:10px}
+  .not{margin-top:16px;font-size:14px;color:var(--gra)}
 
-  .grad{background:var(--gradde)}
-  .tva{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-  @media(max-width:760px){.tva{grid-template-columns:1fr}}
-  table.tider{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linje)}
-  table.tider td{padding:13px 18px;border-bottom:1px solid var(--linje);font-size:16px}
-  table.tider tr:last-child td{border-bottom:0}
-  table.tider td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-  table.tider tr.nu td{background:var(--gradde);font-weight:700}
-  .info-kort{background:#fff;border:1px solid var(--linje);border-radius:14px;padding:24px}
-  .info-kort .rad{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--linje)}
-  .info-kort .rad:last-child{border-bottom:0}
-  .ikon{font-size:22px;width:28px;text-align:center}
-  .info-kort small{display:block;color:var(--mjuk);font-size:13px}
-  .info-kort a{font-weight:700;text-decoration:none;color:var(--glod2)}
+  .tva{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
+  @media(max-width:780px){.tva{grid-template-columns:1fr}}
+  table.tider{width:100%;border-collapse:collapse;font-size:18px}
+  table.tider td{padding:14px 0;border-bottom:1px solid var(--linje)}
+  table.tider td:last-child{text-align:right;font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px}
+  table.tider tr.nu td{color:var(--gul)}
+  .info-kort{background:var(--svart2);padding:26px;border-left:4px solid var(--gul)}
+  .info-kort .rad{display:flex;gap:12px;padding:12px 0}
+  .ikon{width:26px}
+  .info-kort small{display:block;color:var(--gra);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+  .info-kort a{color:var(--gul);font-weight:700;text-decoration:none}
 
-  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  blockquote{background:var(--kol2);color:#e7e5e4;border-radius:14px;padding:26px;font-size:17px}
-  blockquote .stjarnor{display:block;margin-bottom:10px}
-  blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:#a8a29e}
-  .snitt{display:flex;align-items:baseline;gap:12px;margin-bottom:28px}
-  .snitt .tal{font-size:54px;font-weight:800;line-height:1}
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  blockquote{background:var(--gul);color:var(--svart);padding:26px;font-size:18px;font-weight:600;transform:rotate(-1deg)}
+  blockquote:nth-child(2){transform:rotate(1deg);background:var(--gron)}
+  blockquote .stjarnor{color:var(--svart);display:block;margin-bottom:10px}
+  blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:13px;font-weight:400;opacity:.7}
 
-  footer{background:var(--kol);color:#a8a29e;padding:36px 0;font-size:14px}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  footer{border-top:4px solid var(--gul);padding:34px 0;color:var(--gra);font-size:14px}
   footer b{color:#fff}
-
   .ring-flyt{display:none}
-  @media(max-width:640px){
-    .ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-    footer{padding-bottom:90px}
-  }
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20}footer{padding-bottom:90px}}
 </style>
 </head>
 <body>
-
 <div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för Baloo Grillen, inte deras officiella sida.</div>
 
 <header class="top">
   <div class="wrap">
     <a href="#" class="logo">Baloo <span>Grillen</span></a>
-    <nav>
-      <a href="#meny">Meny</a>
-      <a href="#tider">Öppettider</a>
-      <a href="#omdomen" class="dold-mobil">Omdömen</a>
-    </nav>
+    <nav><a href="#meny">Meny</a><a href="#tider">Tider</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
   </div>
 </header>
 
@@ -114,6 +102,7 @@
       <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=Baloo%20Grillen%20%C3%85lidhems%20Centrum%2C%20Ekonomstr%C3%A5ket%201%20907%2030%20Ume%C3%A5" target="_blank" rel="noopener">Hitta hit</a>
     </div>
     <p class="idag" id="idag"></p>
+    <div class="stamp">Öppet till<b>03</b>fre &amp; lör</div>
   </div>
 </section>
 
@@ -121,31 +110,16 @@
   <div class="wrap">
     <h2>Det här är vi kända för</h2>
     <p class="under">Det våra gäster återkommer för.</p>
-    <div class="meny">
-      <div class="ratt">
-        <span class="tag">Specialitet</span>
-        <h3>Kebabtallrik</h3>
-        <p>Många gäster kallar den den godaste de har ätit.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Pizzeria</span>
-        <h3>Pizza</h3>
-        <p>Pizza med tjock kant, lite annorlunda än vanligt.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Ta med</span>
-        <h3>Take away</h3>
-        <p>Rejäla portioner att ta med sig.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
+    <div class="nr-lista">
+      <div class="nr-ratt"><span class="nr">01</span><div><h3>Kebabtallrik</h3><p>Många gäster kallar den den godaste de har ätit.</p><p class="pris">Pris: fylls i</p></div></div>
+      <div class="nr-ratt"><span class="nr">02</span><div><h3>Pizza</h3><p>Pizza med tjock kant, lite annorlunda än vanligt.</p><p class="pris">Pris: fylls i</p></div></div>
+      <div class="nr-ratt"><span class="nr">03</span><div><h3>Take away</h3><p>Rejäla portioner att ta med sig.</p><p class="pris">Pris: fylls i</p></div></div>
     </div>
     <p class="not">I det färdiga förslaget fylls hela menyn och alla priser i.</p>
   </div>
 </section>
 
-<section id="tider" class="grad">
+<section id="tider" style="background:var(--svart2)">
   <div class="wrap tva">
     <div>
       <h2>Öppettider</h2>
@@ -174,7 +148,7 @@
 <section id="omdomen">
   <div class="wrap">
     <h2>Vad gästerna säger</h2>
-    <div class="snitt"><span class="tal">4,1</span><span><span class="stjarnor">★★★★☆</span><br><span style="color:var(--mjuk)">268 omdömen på Google</span></span></div>
+    <p class="under">4,1 av 5 från 268 omdömen på Google.</p>
     <div class="omdomen">
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Den bästa kebaben jag har ätit, trevligt personal.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Rejäla portioner, jätte god kebab tallrik! Servicen var toppen! Trevlig och tillmötesgående personal.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
@@ -184,14 +158,9 @@
 </section>
 
 <footer>
-  <div class="wrap">
-    <div><b>Baloo Grillen</b> · Ålidhems Centrum, Ekonomstråket 1, 907 30 Umeå &middot; <a href="tel:+4690195440">090-19 54 40</a></div>
-    <div>Förslag på ny hemsida</div>
-  </div>
+  <div class="wrap"><b>Baloo Grillen</b> · Ålidhems Centrum, Ekonomstråket 1, 907 30 Umeå &middot; <a href="tel:+4690195440">090-19 54 40</a> · Förslag på ny hemsida</div>
 </footer>
-
 <a class="knapp primar ring-flyt" href="tel:+4690195440">📞 Ring och best&auml;ll</a>
-
 <script>
   (function(){
     // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
@@ -201,6 +170,7 @@
     var rad=document.querySelector('#tidtabell tr[data-dag="'+dag+'"]');
     if(rad) rad.className='nu';
     var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
+    if(!el) return;
     if(igar && igar[1]>24 && h<igar[1]-24){
       el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
     } else if(t && h>=t[0] && h<t[1]){
@@ -214,5 +184,6 @@
     }
   })();
 </script>
+
 </body>
 </html>

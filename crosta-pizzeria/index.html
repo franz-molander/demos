@@ -6,114 +6,112 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Crosta Pizzeria Tomtebo – pizza, kaffe och fika i Tomtebo (förslag)</title>
 <meta name="description" content="Crosta Pizzeria på Näckens väg 17 i Tomtebo. Pizza, kaffe, fika, sallader och mackor. Öppet alla dagar 12–20.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --kol:#1f2a1f; --kol2:#2b3a2b; --glod:#d97706; --glod2:#b45309;
-    --gradde:#fefce8; --text:#1c1917; --mjuk:#78716c; --linje:#e7e5e4;
-  }
+  :root{--papper:#faf6ef;--papper2:#f2ebdf;--brun:#3b2f2a;--mjuk:#7c6a5f;--oliv:#5b6b2f;--terra:#c2562e;--linje:#e4d9c8}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.55}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--papper);color:var(--brun);line-height:1.6}
+  h1,h2,h3,.logo{font-family:Fraunces,Georgia,serif}
   a{color:inherit}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
   .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
-  .forslag b{font-weight:700}
 
-  header.top{position:sticky;top:0;z-index:10;background:var(--kol);color:#fff}
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .logo{font-weight:800;font-size:20px;letter-spacing:.3px;text-decoration:none}
-  .logo span{color:var(--glod)}
-  nav a{color:#d6d3d1;text-decoration:none;margin-left:22px;font-size:15px}
-  nav a:hover{color:#fff}
-  @media(max-width:640px){nav .dold-mobil{display:none}}
+  header.top{text-align:center;padding:26px 0 14px;border-bottom:1px solid var(--linje)}
+  .logo{font-size:34px;font-weight:700;text-decoration:none;font-style:italic;color:var(--oliv)}
+  .logo span{color:var(--terra);font-style:normal}
+  .undertitel{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--mjuk);margin-top:2px}
+  nav{margin-top:12px}
+  nav a{color:var(--mjuk);text-decoration:none;margin:0 12px;font-size:15px}
+  nav a:hover{color:var(--terra)}
 
-  .hero{background:radial-gradient(1200px 500px at 80% -10%,#3f6212 0%,transparent 60%),var(--kol);color:#fff;padding:72px 0 80px}
-  .hero .betyg{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;font-size:14px}
-  .stjarnor{color:#fbbf24;letter-spacing:1px}
-  .hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:18px 0 14px;font-weight:800}
-  .hero h1 em{font-style:normal;color:var(--glod)}
-  .hero p.lead{font-size:clamp(17px,2.4vw,20px);color:#d6d3d1;max-width:560px}
-  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
-  .knapp.primar{background:var(--glod);color:#fff}
-  .knapp.primar:hover{background:var(--glod2)}
-  .knapp.sekundar{border:1.5px solid rgba(255,255,255,.35);color:#fff}
-  .knapp.sekundar:hover{border-color:#fff}
-  .idag{margin-top:22px;font-size:15px;color:#a8a29e}
-  .idag b{color:#fff}
+  .hero{padding:64px 0}
+  .hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:44px;align-items:center}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
+  .hero h1{font-size:clamp(38px,6vw,60px);line-height:1.05;font-weight:700;margin-bottom:18px}
+  .hero h1 em{color:var(--terra)}
+  .lead{font-size:18px;color:var(--mjuk);max-width:520px}
+  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none}
+  .knapp.primar{background:var(--oliv);color:#fff}
+  .knapp.primar:hover{background:#46531f}
+  .knapp.sekundar{border:1.5px solid var(--brun)}
+  .skylt{background:#fff;border:1px solid var(--linje);border-radius:22px;padding:30px;box-shadow:0 18px 40px -24px rgba(59,47,42,.35);transform:rotate(1.5deg)}
+  .skylt .tal{font-family:Fraunces,Georgia,serif;font-size:72px;line-height:1;color:var(--oliv)}
+  .stjarnor{color:#d97706;letter-spacing:2px}
+  .skylt p{color:var(--mjuk);margin-top:6px}
+  .skylt hr{border:0;border-top:1px dashed var(--linje);margin:18px 0}
+  .idag{font-size:15px}
   .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
 
-  section{padding:72px 0}
-  h2{font-size:clamp(26px,4vw,36px);font-weight:800;margin-bottom:8px}
-  .under{color:var(--mjuk);margin-bottom:32px;font-size:17px}
+  section{padding:64px 0}
+  h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:6px}
+  .under{color:var(--mjuk);margin-bottom:28px}
 
-  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  .ratt{border:1px solid var(--linje);border-radius:14px;padding:24px;background:#fff}
-  .ratt .tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--glod2);background:var(--gradde);padding:4px 10px;border-radius:999px;margin-bottom:12px}
-  .ratt h3{font-size:21px;margin-bottom:6px}
-  .ratt p{color:var(--mjuk)}
-  .ratt .pris{margin-top:14px;font-weight:700;color:var(--mjuk);font-size:15px}
-  .not{margin-top:18px;font-size:14px;color:var(--mjuk)}
+  .menykort{background:#fff;border:1px solid var(--linje);border-radius:22px;padding:34px 38px;max-width:720px}
+  .menylista{list-style:none}
+  .menylista li{padding:16px 0;border-bottom:1px dashed var(--linje)}
+  .menylista li:last-child{border-bottom:0}
+  .menylista .rad1{display:flex;align-items:baseline;gap:10px}
+  .menylista .namn{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:700}
+  .menylista .linje{flex:1;border-bottom:2px dotted #cbbba6;transform:translateY(-5px)}
+  .menylista .pris{color:var(--terra);font-weight:600;font-size:14px;white-space:nowrap}
+  .menylista p{color:var(--mjuk);margin-top:4px}
+  .not{margin-top:16px;font-size:14px;color:var(--mjuk)}
 
-  .grad{background:var(--gradde)}
-  .tva{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-  @media(max-width:760px){.tva{grid-template-columns:1fr}}
-  table.tider{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linje)}
-  table.tider td{padding:13px 18px;border-bottom:1px solid var(--linje);font-size:16px}
-  table.tider tr:last-child td{border-bottom:0}
-  table.tider td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-  table.tider tr.nu td{background:var(--gradde);font-weight:700}
-  .info-kort{background:#fff;border:1px solid var(--linje);border-radius:14px;padding:24px}
-  .info-kort .rad{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--linje)}
-  .info-kort .rad:last-child{border-bottom:0}
-  .ikon{font-size:22px;width:28px;text-align:center}
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:780px){.tva{grid-template-columns:1fr}}
+  .ruta{background:var(--papper2);border-radius:22px;padding:30px}
+  table.tider{width:100%;border-collapse:collapse}
+  table.tider td{padding:9px 0;border-bottom:1px solid var(--linje)}
+  table.tider td:last-child{text-align:right}
+  table.tider tr.nu td{color:var(--terra);font-weight:700}
+  .info-kort .rad{display:flex;gap:12px;padding:10px 0}
+  .ikon{width:24px}
   .info-kort small{display:block;color:var(--mjuk);font-size:13px}
-  .info-kort a{font-weight:700;text-decoration:none;color:var(--glod2)}
+  .info-kort a{color:var(--oliv);font-weight:600;text-decoration:none}
 
-  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  blockquote{background:var(--kol2);color:#e7e5e4;border-radius:14px;padding:26px;font-size:17px}
-  blockquote .stjarnor{display:block;margin-bottom:10px}
-  blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:#a8a29e}
-  .snitt{display:flex;align-items:baseline;gap:12px;margin-bottom:28px}
-  .snitt .tal{font-size:54px;font-weight:800;line-height:1}
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+  blockquote{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:20px;line-height:1.45;position:relative;padding-top:34px}
+  blockquote:before{content:"\201C";position:absolute;top:-16px;left:-4px;font-size:80px;color:var(--terra);opacity:.5;font-style:normal}
+  blockquote .stjarnor{display:block;font-style:normal;font-size:14px;margin-bottom:8px}
+  blockquote cite{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:13px;color:var(--mjuk);margin-top:10px}
+  .snitt{display:none}
 
-  footer{background:var(--kol);color:#a8a29e;padding:36px 0;font-size:14px}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  footer{background:var(--oliv);color:#e7ecd6;padding:34px 0;font-size:14px;text-align:center}
   footer b{color:#fff}
-
   .ring-flyt{display:none}
-  @media(max-width:640px){
-    .ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-    footer{padding-bottom:90px}
-  }
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)} footer{padding-bottom:90px}}
 </style>
 </head>
 <body>
-
 <div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för Crosta Pizzeria Tomtebo, inte deras officiella sida.</div>
 
 <header class="top">
-  <div class="wrap">
-    <a href="#" class="logo">Crosta <span>Pizzeria</span></a>
-    <nav>
-      <a href="#meny">Meny</a>
-      <a href="#tider">Öppettider</a>
-      <a href="#omdomen" class="dold-mobil">Omdömen</a>
-    </nav>
-  </div>
+  <a href="#" class="logo">Crosta <span>Pizzeria</span></a>
+  <div class="undertitel">Café · Pizzeria · Restaurang</div>
+  <nav><a href="#meny">Meny</a><a href="#tider">Öppettider</a><a href="#omdomen">Omdömen</a></nav>
 </header>
 
 <section class="hero">
   <div class="wrap">
-    <span class="betyg"><span class="stjarnor">★★★★★</span> 4,7 av 5 · 146 omdömen på Google</span>
-    <h1>Pizza, kaffe och <em>fika</em> i Tomtebo</h1>
-    <p class="lead">Café, pizzeria och restaurang vid Näckens väg. Pizza som gästerna kallar en av Umeås godaste, gott kaffe, sallader och fräscha mackor. Veganska alternativ finns.</p>
-    <div class="knappar">
+    <div>
+      <h1>Pizza, kaffe och <em>fika</em> i Tomtebo</h1>
+      <p class="lead">Café, pizzeria och restaurang vid Näckens väg. Pizza som gästerna kallar en av Umeås godaste, gott kaffe, sallader och fräscha mackor. Veganska alternativ finns.</p>
+      <div class="knappar">
       <a class="knapp primar" href="tel:+46768157788">📞 Ring och best&auml;ll</a>
       <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=Crosta%20Pizzeria%20Tomtebo%20N%C3%A4ckens%20v%C3%A4g%2017%20905%2037%20Ume%C3%A5" target="_blank" rel="noopener">Hitta hit</a>
+      </div>
     </div>
-    <p class="idag" id="idag"></p>
+    <div class="skylt">
+      <div class="tal">4,7</div>
+      <span class="stjarnor">★★★★★</span>
+      <p>146 omdömen på Google</p>
+      <hr>
+      <p class="idag" id="idag"></p>
+    </div>
   </div>
 </section>
 
@@ -121,33 +119,20 @@
   <div class="wrap">
     <h2>Det här är vi kända för</h2>
     <p class="under">Det våra gäster återkommer för.</p>
-    <div class="meny">
-      <div class="ratt">
-        <span class="tag">Specialitet</span>
-        <h3>Pizza</h3>
-        <p>En av de godaste pizzorna i Umeå, enligt våra gäster.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Café</span>
-        <h3>Kaffe och fika</h3>
-        <p>Gott kaffe och fika i en mysig lokal, med sittplatser och uteservering.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Lunch</span>
-        <h3>Sallader och mackor</h3>
-        <p>Goda sallader och fräscha mackor. Veganska alternativ finns.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
+    <div class="menykort">
+      <ul class="menylista">
+        <li><div class="rad1"><span class="namn">Pizza</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>En av de godaste pizzorna i Umeå, enligt våra gäster.</p></li>
+        <li><div class="rad1"><span class="namn">Kaffe och fika</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Gott kaffe och fika i en mysig lokal, med sittplatser och uteservering.</p></li>
+        <li><div class="rad1"><span class="namn">Sallader och mackor</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Goda sallader och fräscha mackor. Veganska alternativ finns.</p></li>
+      </ul>
     </div>
     <p class="not">I det färdiga förslaget fylls hela menyn och alla priser i.</p>
   </div>
 </section>
 
-<section id="tider" class="grad">
+<section id="tider">
   <div class="wrap tva">
-    <div>
+    <div class="ruta">
       <h2>Öppettider</h2>
       <p class="under">Öppet alla dagar i veckan.</p>
       <table class="tider" id="tidtabell">
@@ -160,7 +145,7 @@
         <tr data-dag="0"><td>Söndag</td><td>12–20</td></tr>
       </table>
     </div>
-    <div>
+    <div class="ruta">
       <h2>Hitta hit</h2>
       <p class="under">Vid Näckens väg i Tomtebo.</p>
       <div class="info-kort">
@@ -174,7 +159,7 @@
 <section id="omdomen">
   <div class="wrap">
     <h2>Vad gästerna säger</h2>
-    <div class="snitt"><span class="tal">4,7</span><span><span class="stjarnor">★★★★★</span><br><span style="color:var(--mjuk)">146 omdömen på Google</span></span></div>
+    <p class="under">4,7 av 5 i snitt, från 146 omdömen på Google.</p>
     <div class="omdomen">
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Bästa och den godaste pizza vi nånsin ätit! Kommer absolut att komma tillbaka och jag bor inte i stan utan har några mil att åka.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Super gott pizza möter trevlig lokal och trevlig personal. Super gott kaffe har de också!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
@@ -184,14 +169,9 @@
 </section>
 
 <footer>
-  <div class="wrap">
-    <div><b>Crosta Pizzeria Tomtebo</b> · Näckens väg 17, 905 37 Umeå &middot; <a href="tel:+46768157788">076-815 77 88</a></div>
-    <div>Förslag på ny hemsida</div>
-  </div>
+  <div class="wrap"><b>Crosta Pizzeria Tomtebo</b> · Näckens väg 17, 905 37 Umeå &middot; <a href="tel:+46768157788">076-815 77 88</a><br>Förslag på ny hemsida</div>
 </footer>
-
 <a class="knapp primar ring-flyt" href="tel:+46768157788">📞 Ring och best&auml;ll</a>
-
 <script>
   (function(){
     // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
@@ -201,6 +181,7 @@
     var rad=document.querySelector('#tidtabell tr[data-dag="'+dag+'"]');
     if(rad) rad.className='nu';
     var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
+    if(!el) return;
     if(igar && igar[1]>24 && h<igar[1]-24){
       el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
     } else if(t && h>=t[0] && h<t[1]){
@@ -214,5 +195,6 @@
     }
   })();
 </script>
+
 </body>
 </html>

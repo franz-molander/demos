@@ -6,103 +6,96 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Pizzeria Alanya – pizza att ta med på Östra Kyrkogatan, Umeå (förslag)</title>
 <meta name="description" content="Pizzeria Alanya på Östra Kyrkogatan 67 i Umeå. Pizza och skrovmål att äta här eller ta med.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Roboto+Slab:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --kol:#1c1917; --kol2:#292524; --glod:#dc2626; --glod2:#b91c1c;
-    --gradde:#fef2f2; --text:#1c1917; --mjuk:#78716c; --linje:#e7e5e4;
-  }
+  :root{--rod:#c8102e;--rod2:#9f0d24;--gron:#0f7b3f;--gradde:#fff8ec;--text:#2b2b2b;--mjuk:#6b6b6b;--linje:#eadfcf}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.55}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--gradde);color:var(--text);line-height:1.6}
+  h2,h3{font-family:"Roboto Slab",Georgia,serif}
+  .logo,.hero h1{font-family:Lobster,"Brush Script MT",cursive;font-weight:400}
   a{color:inherit}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
   .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
-  .forslag b{font-weight:700}
+  .rutor{height:16px;background:repeating-conic-gradient(var(--rod) 0 25%,#fff 0 50%) 0 0/16px 16px}
 
-  header.top{position:sticky;top:0;z-index:10;background:var(--kol);color:#fff}
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .logo{font-weight:800;font-size:20px;letter-spacing:.3px;text-decoration:none}
-  .logo span{color:var(--glod)}
-  nav a{color:#d6d3d1;text-decoration:none;margin-left:22px;font-size:15px}
-  nav a:hover{color:#fff}
+  header.top{background:#fff}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .logo{font-size:32px;color:var(--rod);text-decoration:none}
+  .logo span{color:var(--gron)}
+  nav a{text-decoration:none;margin-left:20px;font-weight:600;color:var(--text)}
+  nav a:hover{color:var(--rod)}
   @media(max-width:640px){nav .dold-mobil{display:none}}
 
-  .hero{background:radial-gradient(1200px 500px at 80% -10%,#7f1d1d 0%,transparent 60%),var(--kol);color:#fff;padding:72px 0 80px}
-  .hero .betyg{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;font-size:14px}
-  .stjarnor{color:#fbbf24;letter-spacing:1px}
-  .hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:18px 0 14px;font-weight:800}
-  .hero h1 em{font-style:normal;color:var(--glod)}
-  .hero p.lead{font-size:clamp(17px,2.4vw,20px);color:#d6d3d1;max-width:560px}
-  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
-  .knapp.primar{background:var(--glod);color:#fff}
-  .knapp.primar:hover{background:var(--glod2)}
-  .knapp.sekundar{border:1.5px solid rgba(255,255,255,.35);color:#fff}
-  .knapp.sekundar:hover{border-color:#fff}
-  .idag{margin-top:22px;font-size:15px;color:#a8a29e}
-  .idag b{color:#fff}
+  .hero{background:var(--rod);color:#fff;text-align:center;padding:70px 0 76px}
+  .betyg{font-size:15px;opacity:.95}
+  .stjarnor{color:#fde047;letter-spacing:2px}
+  .hero h1{font-size:clamp(44px,8vw,78px);line-height:1.1;margin:14px 0}
+  .hero h1 em{font-style:normal;color:#fde047}
+  .lead{max-width:600px;margin:0 auto;font-size:18px;opacity:.95}
+  .knappar{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:15px 26px;border-radius:8px;font-weight:800;text-decoration:none;font-size:17px}
+  .knapp.primar{background:#fff;color:var(--rod)}
+  .knapp.primar:hover{background:#fde047}
+  .knapp.sekundar{border:2px solid #fff;color:#fff}
+  .idag{margin-top:20px;font-size:15px}
   .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
 
-  section{padding:72px 0}
-  h2{font-size:clamp(26px,4vw,36px);font-weight:800;margin-bottom:8px}
-  .under{color:var(--mjuk);margin-bottom:32px;font-size:17px}
+  section{padding:66px 0}
+  h2{font-size:clamp(28px,4vw,38px);text-align:center;color:var(--rod)}
+  .under{text-align:center;color:var(--mjuk);margin:6px 0 34px}
 
-  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  .ratt{border:1px solid var(--linje);border-radius:14px;padding:24px;background:#fff}
-  .ratt .tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--glod2);background:var(--gradde);padding:4px 10px;border-radius:999px;margin-bottom:12px}
-  .ratt h3{font-size:21px;margin-bottom:6px}
+  .steg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+  @media(max-width:700px){.steg{grid-template-columns:1fr}}
+  .steg div{background:#fff;border-radius:14px;padding:26px;text-align:center;border:1px solid var(--linje)}
+  .steg div:before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;background:var(--gron);color:#fff;font-family:"Roboto Slab",serif;font-weight:700;font-size:22px}
+  .steg h3{font-size:19px;margin-bottom:4px}
+  .steg p{color:var(--mjuk);font-size:15px}
+
+  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .ratt{background:#fff;border-radius:14px;padding:24px;border-top:6px solid var(--rod);box-shadow:0 6px 18px -12px rgba(0,0,0,.3)}
+  .ratt .tag{font-size:12px;font-weight:700;color:var(--gron);text-transform:uppercase;letter-spacing:1px}
+  .ratt h3{font-size:22px;margin:6px 0}
   .ratt p{color:var(--mjuk)}
-  .ratt .pris{margin-top:14px;font-weight:700;color:var(--mjuk);font-size:15px}
-  .not{margin-top:18px;font-size:14px;color:var(--mjuk)}
+  .ratt .pris{margin-top:12px;color:var(--rod);font-weight:700}
+  .not{text-align:center;margin-top:18px;font-size:14px;color:var(--mjuk)}
 
-  .grad{background:var(--gradde)}
-  .tva{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:26px}
   @media(max-width:760px){.tva{grid-template-columns:1fr}}
-  table.tider{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linje)}
-  table.tider td{padding:13px 18px;border-bottom:1px solid var(--linje);font-size:16px}
-  table.tider tr:last-child td{border-bottom:0}
-  table.tider td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-  table.tider tr.nu td{background:var(--gradde);font-weight:700}
-  .info-kort{background:#fff;border:1px solid var(--linje);border-radius:14px;padding:24px}
-  .info-kort .rad{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--linje)}
-  .info-kort .rad:last-child{border-bottom:0}
-  .ikon{font-size:22px;width:28px;text-align:center}
+  .tva h2,.tva .under{text-align:left}
+  .ruta{background:#fff;border-radius:14px;padding:28px;border:1px solid var(--linje)}
+  table.tider{width:100%;border-collapse:collapse}
+  table.tider td{padding:10px 0;border-bottom:1px dashed var(--linje)}
+  table.tider td:last-child{text-align:right;font-weight:600}
+  table.tider tr.nu td{color:var(--rod);font-weight:800}
+  .info-kort .rad{display:flex;gap:12px;padding:10px 0}
+  .ikon{width:24px}
   .info-kort small{display:block;color:var(--mjuk);font-size:13px}
-  .info-kort a{font-weight:700;text-decoration:none;color:var(--glod2)}
+  .info-kort a{color:var(--rod);font-weight:700;text-decoration:none}
 
-  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  blockquote{background:var(--kol2);color:#e7e5e4;border-radius:14px;padding:26px;font-size:17px}
-  blockquote .stjarnor{display:block;margin-bottom:10px}
-  blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:#a8a29e}
-  .snitt{display:flex;align-items:baseline;gap:12px;margin-bottom:28px}
-  .snitt .tal{font-size:54px;font-weight:800;line-height:1}
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  blockquote{background:#fff;border-radius:14px;padding:24px;border:2px solid var(--linje);font-size:17px}
+  blockquote .stjarnor{display:block;color:var(--rod);margin-bottom:8px}
+  blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:13px;color:var(--mjuk)}
 
-  footer{background:var(--kol);color:#a8a29e;padding:36px 0;font-size:14px}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  footer{background:var(--gron);color:#d1fae5;padding:30px 0;text-align:center;font-size:14px}
   footer b{color:#fff}
-
   .ring-flyt{display:none}
-  @media(max-width:640px){
-    .ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-    footer{padding-bottom:90px}
-  }
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;background:var(--rod)!important;color:#fff!important;box-shadow:0 8px 24px rgba(0,0,0,.25)}footer{padding-bottom:90px}}
 </style>
 </head>
 <body>
-
 <div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för Pizzeria Alanya, inte deras officiella sida.</div>
 
 <header class="top">
   <div class="wrap">
     <a href="#" class="logo">Pizzeria <span>Alanya</span></a>
-    <nav>
-      <a href="#meny">Meny</a>
-      <a href="#tider">Öppettider</a>
-      <a href="#omdomen" class="dold-mobil">Omdömen</a>
-    </nav>
+    <nav><a href="#meny">Meny</a><a href="#tider">Öppettider</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
   </div>
 </header>
+<div class="rutor"></div>
 
 <section class="hero">
   <div class="wrap">
@@ -116,8 +109,21 @@
     <p class="idag" id="idag"></p>
   </div>
 </section>
+<div class="rutor"></div>
 
-<section id="meny">
+<section>
+  <div class="wrap">
+    <h2>Så beställer du</h2>
+    <p class="under">Enkelt och snabbt, varje gång.</p>
+    <div class="steg">
+      <div><h3>Ring oss</h3><p>Säg vad du vill ha och när du kommer.</p></div>
+      <div><h3>Vi lagar maten</h3><p>Din pizza görs i ordning direkt.</p></div>
+      <div><h3>Hämta</h3><p>Maten är klar när du kommer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="meny" style="background:#fff">
   <div class="wrap">
     <h2>Det här är vi kända för</h2>
     <p class="under">Det våra gäster återkommer för.</p>
@@ -145,9 +151,9 @@
   </div>
 </section>
 
-<section id="tider" class="grad">
+<section id="tider">
   <div class="wrap tva">
-    <div>
+    <div class="ruta">
       <h2>Öppettider</h2>
       <p class="under">Kvällar på vardagar, från lunch på helgen.</p>
       <table class="tider" id="tidtabell">
@@ -160,7 +166,7 @@
         <tr data-dag="0"><td>Söndag</td><td>12–20</td></tr>
       </table>
     </div>
-    <div>
+    <div class="ruta">
       <h2>Hitta hit</h2>
       <p class="under">På Östra Kyrkogatan i centrala Umeå.</p>
       <div class="info-kort">
@@ -171,10 +177,10 @@
   </div>
 </section>
 
-<section id="omdomen">
+<section id="omdomen" style="background:#fff">
   <div class="wrap">
     <h2>Vad gästerna säger</h2>
-    <div class="snitt"><span class="tal">3,9</span><span><span class="stjarnor">★★★★☆</span><br><span style="color:var(--mjuk)">112 omdömen på Google</span></span></div>
+    <p class="under">3,9 av 5 från 112 omdömen på Google.</p>
     <div class="omdomen">
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Det här stället kan jag verkligen rekommendera, trevlig personal och goda pizzor.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Det är världens goaste pizzor och skrovmål ja allt smakar super bra. Trevlig och snabb personal som gör så god mat.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
@@ -183,15 +189,11 @@
   </div>
 </section>
 
+<div class="rutor"></div>
 <footer>
-  <div class="wrap">
-    <div><b>Pizzeria Alanya</b> · Östra Kyrkogatan 67, 903 43 Umeå &middot; <a href="tel:+4690141500">090-14 15 00</a></div>
-    <div>Förslag på ny hemsida</div>
-  </div>
+  <div class="wrap"><b>Pizzeria Alanya</b> · Östra Kyrkogatan 67, 903 43 Umeå &middot; <a href="tel:+4690141500">090-14 15 00</a><br>Förslag på ny hemsida</div>
 </footer>
-
 <a class="knapp primar ring-flyt" href="tel:+4690141500">📞 Ring och best&auml;ll</a>
-
 <script>
   (function(){
     // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
@@ -201,6 +203,7 @@
     var rad=document.querySelector('#tidtabell tr[data-dag="'+dag+'"]');
     if(rad) rad.className='nu';
     var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
+    if(!el) return;
     if(igar && igar[1]>24 && h<igar[1]-24){
       el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
     } else if(t && h>=t[0] && h<t[1]){
@@ -214,5 +217,6 @@
     }
   })();
 </script>
+
 </body>
 </html>

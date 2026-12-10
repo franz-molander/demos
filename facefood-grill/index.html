@@ -6,114 +6,117 @@
 <meta name="robots" content="noindex, nofollow">
 <title>FaceFood Grill – kebab, kyckling och falafel på Umeå universitet (förslag)</title>
 <meta name="description" content="FaceFood Grill på Linnaeus väg 25, Umeå universitet. Falafel, kebab och kyckling. Öppet vardagar 11–18.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --kol:#0f172a; --kol2:#1e293b; --glod:#2563eb; --glod2:#1d4ed8;
-    --gradde:#eff6ff; --text:#1c1917; --mjuk:#78716c; --linje:#e7e5e4;
-  }
+  :root{--bla:#2563eb;--bla2:#1d4ed8;--ljus:#eef4ff;--mint:#a7f3d0;--rosa:#fbcfe8;--gul:#fde68a;--text:#1e293b;--mjuk:#64748b;--linje:#dbe4f5}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.55}
+  body{font-family:Nunito,system-ui,sans-serif;background:var(--ljus);color:var(--text);line-height:1.6}
+  h1,h2,h3,.logo{font-weight:900}
   a{color:inherit}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
   .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
-  .forslag b{font-weight:700}
 
-  header.top{position:sticky;top:0;z-index:10;background:var(--kol);color:#fff}
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .logo{font-weight:800;font-size:20px;letter-spacing:.3px;text-decoration:none}
-  .logo span{color:var(--glod)}
-  nav a{color:#d6d3d1;text-decoration:none;margin-left:22px;font-size:15px}
-  nav a:hover{color:#fff}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo{font-size:24px;text-decoration:none;background:#fff;padding:8px 16px;border-radius:999px;box-shadow:0 4px 14px -8px rgba(37,99,235,.5)}
+  .logo span{color:var(--bla)}
+  nav a{text-decoration:none;margin-left:18px;font-weight:700;color:var(--mjuk)}
+  nav a:hover{color:var(--bla)}
   @media(max-width:640px){nav .dold-mobil{display:none}}
 
-  .hero{background:radial-gradient(1200px 500px at 80% -10%,#1e3a8a 0%,transparent 60%),var(--kol);color:#fff;padding:72px 0 80px}
-  .hero .betyg{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;font-size:14px}
-  .stjarnor{color:#fbbf24;letter-spacing:1px}
-  .hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:18px 0 14px;font-weight:800}
-  .hero h1 em{font-style:normal;color:var(--glod)}
-  .hero p.lead{font-size:clamp(17px,2.4vw,20px);color:#d6d3d1;max-width:560px}
-  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
-  .knapp.primar{background:var(--glod);color:#fff}
-  .knapp.primar:hover{background:var(--glod2)}
-  .knapp.sekundar{border:1.5px solid rgba(255,255,255,.35);color:#fff}
-  .knapp.sekundar:hover{border-color:#fff}
-  .idag{margin-top:22px;font-size:15px;color:#a8a29e}
-  .idag b{color:#fff}
-  .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  .hero{padding:40px 0 70px}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
+  .pill{display:inline-block;background:var(--mint);color:#065f46;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+  .hero h1{font-size:clamp(40px,7vw,66px);line-height:1.05}
+  .hero h1 em{font-style:normal;color:var(--bla);background:linear-gradient(transparent 62%,var(--gul) 62%)}
+  .lead{font-size:18px;color:var(--mjuk);margin-top:16px;max-width:500px}
+  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:16px;font-weight:800;text-decoration:none}
+  .knapp.primar{background:var(--bla);color:#fff;box-shadow:0 10px 20px -10px var(--bla)}
+  .knapp.primar:hover{background:var(--bla2)}
+  .knapp.sekundar{background:#fff;color:var(--bla)}
+  .lunchkort{background:#fff;border-radius:28px;padding:28px;box-shadow:0 24px 50px -30px rgba(30,41,59,.45)}
+  .lunchkort h3{font-size:14px;text-transform:uppercase;letter-spacing:2px;color:var(--mjuk);margin-bottom:12px}
+  .lunchkort .rad{display:flex;justify-content:space-between;padding:10px 0;border-bottom:2px dashed var(--linje);font-weight:700}
+  .lunchkort .rad:last-of-type{border-bottom:0}
+  .betygrad{display:flex;align-items:center;gap:10px;margin-top:14px;background:var(--ljus);border-radius:16px;padding:12px 16px}
+  .betygrad b{font-size:30px;color:var(--bla)}
+  .stjarnor{color:#f59e0b;letter-spacing:1px}
+  .idag{margin-top:14px;font-weight:700}
+  .prick{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 
-  section{padding:72px 0}
-  h2{font-size:clamp(26px,4vw,36px);font-weight:800;margin-bottom:8px}
-  .under{color:var(--mjuk);margin-bottom:32px;font-size:17px}
+  section{padding:60px 0}
+  h2{font-size:clamp(30px,5vw,42px)}
+  .under{color:var(--mjuk);margin:4px 0 28px;font-size:17px}
 
-  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  .ratt{border:1px solid var(--linje);border-radius:14px;padding:24px;background:#fff}
-  .ratt .tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--glod2);background:var(--gradde);padding:4px 10px;border-radius:999px;margin-bottom:12px}
-  .ratt h3{font-size:21px;margin-bottom:6px}
-  .ratt p{color:var(--mjuk)}
-  .ratt .pris{margin-top:14px;font-weight:700;color:var(--mjuk);font-size:15px}
-  .not{margin-top:18px;font-size:14px;color:var(--mjuk)}
+  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .ratt{border-radius:24px;padding:26px}
+  .ratt:nth-child(1){background:var(--mint)}
+  .ratt:nth-child(2){background:var(--rosa)}
+  .ratt:nth-child(3){background:var(--gul)}
+  .ratt .tag{display:inline-block;background:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.6px}
+  .ratt h3{font-size:24px;margin:10px 0 4px}
+  .ratt p{color:#334155}
+  .ratt .pris{margin-top:12px;font-weight:800}
+  .not{margin-top:16px;font-size:14px;color:var(--mjuk)}
 
-  .grad{background:var(--gradde)}
-  .tva{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:22px}
   @media(max-width:760px){.tva{grid-template-columns:1fr}}
-  table.tider{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linje)}
-  table.tider td{padding:13px 18px;border-bottom:1px solid var(--linje);font-size:16px}
-  table.tider tr:last-child td{border-bottom:0}
-  table.tider td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-  table.tider tr.nu td{background:var(--gradde);font-weight:700}
-  .info-kort{background:#fff;border:1px solid var(--linje);border-radius:14px;padding:24px}
-  .info-kort .rad{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--linje)}
-  .info-kort .rad:last-child{border-bottom:0}
-  .ikon{font-size:22px;width:28px;text-align:center}
+  .ruta{background:#fff;border-radius:28px;padding:28px}
+  table.tider{width:100%;border-collapse:collapse}
+  table.tider td{padding:10px 0;border-bottom:2px dashed var(--linje);font-weight:700}
+  table.tider td:last-child{text-align:right}
+  table.tider tr.nu td{color:var(--bla)}
+  .info-kort .rad{display:flex;gap:12px;padding:10px 0}
+  .ikon{width:24px}
   .info-kort small{display:block;color:var(--mjuk);font-size:13px}
-  .info-kort a{font-weight:700;text-decoration:none;color:var(--glod2)}
+  .info-kort a{color:var(--bla);font-weight:800;text-decoration:none}
 
-  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  blockquote{background:var(--kol2);color:#e7e5e4;border-radius:14px;padding:26px;font-size:17px}
-  blockquote .stjarnor{display:block;margin-bottom:10px}
-  blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:#a8a29e}
-  .snitt{display:flex;align-items:baseline;gap:12px;margin-bottom:28px}
-  .snitt .tal{font-size:54px;font-weight:800;line-height:1}
+  .omdomen{display:flex;flex-direction:column;gap:16px;max-width:680px}
+  blockquote{background:#fff;border-radius:22px 22px 22px 6px;padding:18px 22px;font-size:17px;max-width:520px;box-shadow:0 8px 20px -14px rgba(30,41,59,.4)}
+  blockquote:nth-child(even){align-self:flex-end;background:var(--bla);color:#fff;border-radius:22px 22px 6px 22px}
+  blockquote:nth-child(even) cite{color:#c7d7fe}
+  blockquote .stjarnor{display:block;font-size:14px;margin-bottom:4px}
+  blockquote cite{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--mjuk)}
 
-  footer{background:var(--kol);color:#a8a29e;padding:36px 0;font-size:14px}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-  footer b{color:#fff}
-
+  footer{padding:30px 0 40px;color:var(--mjuk);font-size:14px;text-align:center}
+  footer b{color:var(--text)}
   .ring-flyt{display:none}
-  @media(max-width:640px){
-    .ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-    footer{padding-bottom:90px}
-  }
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20}footer{padding-bottom:90px}}
 </style>
 </head>
 <body>
-
 <div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för FaceFood Grill, inte deras officiella sida.</div>
 
 <header class="top">
   <div class="wrap">
     <a href="#" class="logo">FaceFood <span>Grill</span></a>
-    <nav>
-      <a href="#meny">Meny</a>
-      <a href="#tider">Öppettider</a>
-      <a href="#omdomen" class="dold-mobil">Omdömen</a>
-    </nav>
+    <nav><a href="#meny">Meny</a><a href="#tider">Öppettider</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
-    <span class="betyg"><span class="stjarnor">★★★★★</span> 4,5 av 5 · 80 omdömen på Google</span>
-    <h1>Campusets bästa <em>falafel</em></h1>
-    <p class="lead">Kebab, kyckling och falafel mitt på Umeå universitet. Prisvärd och mättande lunch, med pommes till allt.</p>
-    <div class="knappar">
+    <div>
+      <span class="pill">Mitt på campus</span>
+      <h1>Campusets bästa <em>falafel</em></h1>
+      <p class="lead">Kebab, kyckling och falafel mitt på Umeå universitet. Prisvärd och mättande lunch, med pommes till allt.</p>
+      <div class="knappar">
       <a class="knapp primar" href="https://www.google.com/maps/search/?api=1&query=FaceFood%20Grill%20Linnaeus%20v%C3%A4g%2025%20907%2036%20Ume%C3%A5" target="_blank" rel="noopener">Hitta hit</a>
       <a class="knapp sekundar" href="#meny">Se menyn</a>
+      </div>
     </div>
-    <p class="idag" id="idag"></p>
+    <div class="lunchkort">
+      <h3>Dagens info</h3>
+      <div class="rad"><span>Vardagar</span><span>11–18</span></div>
+      <div class="rad"><span>Helger</span><span>Stängt</span></div>
+      <div class="rad"><span>Var</span><span>Linnaeus väg 25</span></div>
+      <p class="idag" id="idag"></p>
+      <div class="betygrad"><b>4,5</b><span><span class="stjarnor">★★★★★</span><br>80 omdömen på Google</span></div>
+    </div>
   </div>
 </section>
 
@@ -145,9 +148,9 @@
   </div>
 </section>
 
-<section id="tider" class="grad">
+<section id="tider">
   <div class="wrap tva">
-    <div>
+    <div class="ruta">
       <h2>Öppettider</h2>
       <p class="under">Lunch och eftermiddag på vardagar.</p>
       <table class="tider" id="tidtabell">
@@ -160,7 +163,7 @@
         <tr data-dag="0"><td>Söndag</td><td>Stängt</td></tr>
       </table>
     </div>
-    <div>
+    <div class="ruta">
       <h2>Hitta hit</h2>
       <p class="under">På Umeå universitet, Linnaeus väg.</p>
       <div class="info-kort">
@@ -174,7 +177,7 @@
 <section id="omdomen">
   <div class="wrap">
     <h2>Vad gästerna säger</h2>
-    <div class="snitt"><span class="tal">4,5</span><span><span class="stjarnor">★★★★★</span><br><span style="color:var(--mjuk)">80 omdömen på Google</span></span></div>
+    <p class="under">4,5 av 5 från 80 omdömen på Google.</p>
     <div class="omdomen">
       <blockquote><span class="stjarnor">★★★★☆</span>&quot;Underbart ställe! Falafelrullen måste lätt vara den bästa jag smakat!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Man får väldigt mycket mat, det är prisvärt och otroligt gott. Bättre lunch som student finns nog inte.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
@@ -184,14 +187,9 @@
 </section>
 
 <footer>
-  <div class="wrap">
-    <div><b>FaceFood Grill</b> · Linnaeus väg 25, 907 36 Umeå</div>
-    <div>Förslag på ny hemsida</div>
-  </div>
+  <div class="wrap"><b>FaceFood Grill</b> · Linnaeus väg 25, 907 36 Umeå<br>Förslag på ny hemsida</div>
 </footer>
-
 <a class="knapp primar ring-flyt" href="https://www.google.com/maps/search/?api=1&query=FaceFood%20Grill%20Linnaeus%20v%C3%A4g%2025%20907%2036%20Ume%C3%A5" target="_blank" rel="noopener">Hitta hit</a>
-
 <script>
   (function(){
     // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
@@ -201,6 +199,7 @@
     var rad=document.querySelector('#tidtabell tr[data-dag="'+dag+'"]');
     if(rad) rad.className='nu';
     var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
+    if(!el) return;
     if(igar && igar[1]>24 && h<igar[1]-24){
       el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
     } else if(t && h>=t[0] && h<t[1]){
@@ -214,5 +213,6 @@
     }
   })();
 </script>
+
 </body>
 </html>

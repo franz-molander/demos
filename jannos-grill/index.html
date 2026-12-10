@@ -6,114 +6,105 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Jannos Grill & Pizzeria – grill och pizza på Verkstadsgatan, Umeå (förslag)</title>
 <meta name="description" content="Jannos Grill & Pizzeria på Verkstadsgatan 9 i Umeå. Kebabtallrik, pizza och grillmat med rejäla portioner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --kol:#18181b; --kol2:#27272a; --glod:#f59e0b; --glod2:#d97706;
-    --gradde:#fffbeb; --text:#1c1917; --mjuk:#78716c; --linje:#e7e5e4;
-  }
+  :root{--orange:#f97316;--orange2:#ea580c;--svart:#111;--vit:#fff;--gradde:#fff4e6;--mjuk:#555;--linje:#f1d9bd}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.55}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--vit);color:var(--svart);line-height:1.55}
+  h1,h2,h3,.logo,.stampel{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:1px}
   a{color:inherit}
   .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-
   .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
-  .forslag b{font-weight:700}
 
-  header.top{position:sticky;top:0;z-index:10;background:var(--kol);color:#fff}
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .logo{font-weight:800;font-size:20px;letter-spacing:.3px;text-decoration:none}
-  .logo span{color:var(--glod)}
-  nav a{color:#d6d3d1;text-decoration:none;margin-left:22px;font-size:15px}
-  nav a:hover{color:#fff}
+  header.top{background:var(--svart);color:#fff}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .logo{font-size:34px;text-decoration:none}
+  .logo span{color:var(--orange)}
+  nav a{text-decoration:none;margin-left:22px;font-weight:700;color:#ddd}
+  nav a:hover{color:var(--orange)}
   @media(max-width:640px){nav .dold-mobil{display:none}}
 
-  .hero{background:radial-gradient(1200px 500px at 80% -10%,#78350f 0%,transparent 60%),var(--kol);color:#fff;padding:72px 0 80px}
-  .hero .betyg{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;font-size:14px}
+  .hero{background:var(--orange);color:var(--svart);padding:64px 0 74px;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:center}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
+  .hero h1{font-size:clamp(60px,11vw,124px);line-height:.88}
+  .hero h1 em{font-style:normal;color:#fff;-webkit-text-stroke:2px var(--svart)}
+  .lead{font-size:19px;font-weight:600;max-width:520px;margin-top:18px}
+  .betyg{display:inline-block;background:var(--svart);color:#fff;padding:5px 12px;font-size:14px;margin-bottom:16px}
   .stjarnor{color:#fbbf24;letter-spacing:1px}
-  .hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:18px 0 14px;font-weight:800}
-  .hero h1 em{font-style:normal;color:var(--glod)}
-  .hero p.lead{font-size:clamp(17px,2.4vw,20px);color:#d6d3d1;max-width:560px}
-  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
-  .knapp.primar{background:var(--glod);color:#fff}
-  .knapp.primar:hover{background:var(--glod2)}
-  .knapp.sekundar{border:1.5px solid rgba(255,255,255,.35);color:#fff}
-  .knapp.sekundar:hover{border-color:#fff}
-  .idag{margin-top:22px;font-size:15px;color:#a8a29e}
-  .idag b{color:#fff}
-  .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  .stampel{justify-self:center;width:230px;height:230px;border:6px solid var(--svart);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:34px;line-height:.95;transform:rotate(-10deg);background:#fff;box-shadow:10px 10px 0 var(--svart)}
+  .stampel small{font-size:20px;color:var(--orange2)}
+  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;font-weight:800;text-decoration:none;font-size:17px;border:3px solid var(--svart);box-shadow:5px 5px 0 var(--svart)}
+  .knapp.primar{background:var(--svart);color:#fff}
+  .knapp.sekundar{background:#fff}
+  .knapp:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--svart)}
+  .idag{margin-top:20px;font-weight:600}
+  .prick{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle;border:2px solid var(--svart)}
 
-  section{padding:72px 0}
-  h2{font-size:clamp(26px,4vw,36px);font-weight:800;margin-bottom:8px}
-  .under{color:var(--mjuk);margin-bottom:32px;font-size:17px}
+  section{padding:70px 0}
+  h2{font-size:clamp(44px,7vw,72px);line-height:.95}
+  .under{color:var(--mjuk);margin:8px 0 32px;font-size:17px}
 
-  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  .ratt{border:1px solid var(--linje);border-radius:14px;padding:24px;background:#fff}
-  .ratt .tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--glod2);background:var(--gradde);padding:4px 10px;border-radius:999px;margin-bottom:12px}
-  .ratt h3{font-size:21px;margin-bottom:6px}
+  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+  .ratt{position:relative;background:var(--gradde);padding:28px 26px 24px 44px;clip-path:polygon(22px 0,100% 0,100% 100%,22px 100%,0 50%)}
+  .ratt:before{content:"";position:absolute;left:16px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#fff;border:2px solid var(--orange2)}
+  .ratt .tag{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:var(--orange2)}
+  .ratt h3{font-size:36px;line-height:1;margin:4px 0}
   .ratt p{color:var(--mjuk)}
-  .ratt .pris{margin-top:14px;font-weight:700;color:var(--mjuk);font-size:15px}
+  .ratt .pris{margin-top:10px;font-weight:800;color:var(--svart)}
   .not{margin-top:18px;font-size:14px;color:var(--mjuk)}
 
-  .grad{background:var(--gradde)}
-  .tva{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-  @media(max-width:760px){.tva{grid-template-columns:1fr}}
-  table.tider{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linje)}
-  table.tider td{padding:13px 18px;border-bottom:1px solid var(--linje);font-size:16px}
-  table.tider tr:last-child td{border-bottom:0}
-  table.tider td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-  table.tider tr.nu td{background:var(--gradde);font-weight:700}
-  .info-kort{background:#fff;border:1px solid var(--linje);border-radius:14px;padding:24px}
-  .info-kort .rad{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--linje)}
-  .info-kort .rad:last-child{border-bottom:0}
-  .ikon{font-size:22px;width:28px;text-align:center}
-  .info-kort small{display:block;color:var(--mjuk);font-size:13px}
-  .info-kort a{font-weight:700;text-decoration:none;color:var(--glod2)}
+  .svart{background:var(--svart);color:#fff}
+  .svart .under{color:#aaa}
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  @media(max-width:780px){.tva{grid-template-columns:1fr}}
+  table.tider{width:100%;border-collapse:collapse;font-size:18px}
+  table.tider td{padding:12px 0;border-bottom:1px solid #333}
+  table.tider td:last-child{text-align:right;font-family:"Bebas Neue",Impact,sans-serif;font-size:26px;letter-spacing:1px}
+  table.tider tr.nu td{color:var(--orange)}
+  .info-kort .rad{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #333}
+  .ikon{width:26px}
+  .info-kort small{display:block;color:#aaa;font-size:13px}
+  .info-kort a{color:var(--orange);font-weight:700;text-decoration:none}
 
-  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  blockquote{background:var(--kol2);color:#e7e5e4;border-radius:14px;padding:26px;font-size:17px}
-  blockquote .stjarnor{display:block;margin-bottom:10px}
-  blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:#a8a29e}
-  .snitt{display:flex;align-items:baseline;gap:12px;margin-bottom:28px}
-  .snitt .tal{font-size:54px;font-weight:800;line-height:1}
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+  blockquote{position:relative;background:var(--gradde);border:3px solid var(--svart);border-radius:18px;padding:24px;font-size:18px;font-weight:600}
+  blockquote:after{content:"";position:absolute;left:34px;bottom:-18px;width:26px;height:26px;background:var(--gradde);border-right:3px solid var(--svart);border-bottom:3px solid var(--svart);transform:rotate(45deg)}
+  blockquote .stjarnor{display:block;margin-bottom:8px;color:var(--orange2)}
+  blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:13px;font-weight:400;color:var(--mjuk)}
 
-  footer{background:var(--kol);color:#a8a29e;padding:36px 0;font-size:14px}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-  footer b{color:#fff}
-
+  footer{background:var(--orange);padding:30px 0;font-size:14px;font-weight:600}
   .ring-flyt{display:none}
-  @media(max-width:640px){
-    .ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-    footer{padding-bottom:90px}
-  }
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20}footer{padding-bottom:90px}}
 </style>
 </head>
 <body>
-
 <div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för Jannos Grill & Pizzeria, inte deras officiella sida.</div>
 
 <header class="top">
   <div class="wrap">
     <a href="#" class="logo">Jannos <span>Grill</span></a>
-    <nav>
-      <a href="#meny">Meny</a>
-      <a href="#tider">Öppettider</a>
-      <a href="#omdomen" class="dold-mobil">Omdömen</a>
-    </nav>
+    <nav><a href="#meny">Meny</a><a href="#tider">Öppettider</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
-    <span class="betyg"><span class="stjarnor">★★★☆☆</span> 3,3 av 5 · 145 omdömen på Google</span>
-    <h1>Stora portioner, <em>små priser</em></h1>
-    <p class="lead">Grill och pizzeria på Verkstadsgatan. Prisvärd kebabtallrik, pizza och grillmat. Ät här eller ta med.</p>
-    <div class="knappar">
+    <div>
+      <span class="betyg"><span class="stjarnor">★★★☆☆</span> 3,3 av 5 · 145 omdömen på Google</span>
+      <h1>Stora portioner, <em>små priser</em></h1>
+      <p class="lead">Grill och pizzeria på Verkstadsgatan. Prisvärd kebabtallrik, pizza och grillmat. Ät här eller ta med.</p>
+      <div class="knappar">
       <a class="knapp primar" href="tel:+4690135705">📞 Ring och best&auml;ll</a>
       <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=Jannos%20Grill%20%26%20Pizzeria%20Verkstadsgatan%209%20904%2032%20Ume%C3%A5" target="_blank" rel="noopener">Hitta hit</a>
+      </div>
+      <p class="idag" id="idag"></p>
     </div>
-    <p class="idag" id="idag"></p>
+    <div class="stampel"><small>Mätt</small>Riktigt<br>mycket mat<small>för en liten slant</small></div>
   </div>
 </section>
 
@@ -145,7 +136,7 @@
   </div>
 </section>
 
-<section id="tider" class="grad">
+<section id="tider" class="svart">
   <div class="wrap tva">
     <div>
       <h2>Öppettider</h2>
@@ -174,7 +165,7 @@
 <section id="omdomen">
   <div class="wrap">
     <h2>Vad gästerna säger</h2>
-    <div class="snitt"><span class="tal">3,3</span><span><span class="stjarnor">★★★☆☆</span><br><span style="color:var(--mjuk)">145 omdömen på Google</span></span></div>
+    <p class="under">Omdömen från Google.</p>
     <div class="omdomen">
       <blockquote><span class="stjarnor">★★★★☆</span>&quot;Från en som mestadels bor på hotell och således frekvent äter ut skulle jag absolut rekommendera kebabtallriken på Jannos. Prisvärd och mycket god.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Maten var god, färsk och riktigt mycket mat för en liten slant.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
@@ -183,14 +174,9 @@
 </section>
 
 <footer>
-  <div class="wrap">
-    <div><b>Jannos Grill & Pizzeria</b> · Verkstadsgatan 9, 904 32 Umeå &middot; <a href="tel:+4690135705">090-13 57 05</a></div>
-    <div>Förslag på ny hemsida</div>
-  </div>
+  <div class="wrap"><b>Jannos Grill & Pizzeria</b> · Verkstadsgatan 9, 904 32 Umeå &middot; <a href="tel:+4690135705">090-13 57 05</a> · Förslag på ny hemsida</div>
 </footer>
-
 <a class="knapp primar ring-flyt" href="tel:+4690135705">📞 Ring och best&auml;ll</a>
-
 <script>
   (function(){
     // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
@@ -200,6 +186,7 @@
     var rad=document.querySelector('#tidtabell tr[data-dag="'+dag+'"]');
     if(rad) rad.className='nu';
     var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
+    if(!el) return;
     if(igar && igar[1]>24 && h<igar[1]-24){
       el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
     } else if(t && h>=t[0] && h<t[1]){
@@ -213,5 +200,6 @@
     }
   })();
 </script>
+
 </body>
 </html>
