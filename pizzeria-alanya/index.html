@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pizzeria Alanya – pizza att ta med på Östra Kyrkogatan, Umeå (förslag)</title>
+<meta name="description" content="Pizzeria Alanya på Östra Kyrkogatan 67 i Umeå. Pizza och skrovmål att äta här eller ta med.">
+<style>
+  :root{
+    --kol:#1c1917; --kol2:#292524; --glod:#dc2626; --glod2:#b91c1c;
+    --gradde:#fef2f2; --text:#1c1917; --mjuk:#78716c; --linje:#e7e5e4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+  .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
+  .forslag b{font-weight:700}
+
+  header.top{position:sticky;top:0;z-index:10;background:var(--kol);color:#fff}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-weight:800;font-size:20px;letter-spacing:.3px;text-decoration:none}
+  .logo span{color:var(--glod)}
+  nav a{color:#d6d3d1;text-decoration:none;margin-left:22px;font-size:15px}
+  nav a:hover{color:#fff}
+  @media(max-width:640px){nav .dold-mobil{display:none}}
+
+  .hero{background:radial-gradient(1200px 500px at 80% -10%,#7f1d1d 0%,transparent 60%),var(--kol);color:#fff;padding:72px 0 80px}
+  .hero .betyg{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;font-size:14px}
+  .stjarnor{color:#fbbf24;letter-spacing:1px}
+  .hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:18px 0 14px;font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--glod)}
+  .hero p.lead{font-size:clamp(17px,2.4vw,20px);color:#d6d3d1;max-width:560px}
+  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
+  .knapp.primar{background:var(--glod);color:#fff}
+  .knapp.primar:hover{background:var(--glod2)}
+  .knapp.sekundar{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+  .knapp.sekundar:hover{border-color:#fff}
+  .idag{margin-top:22px;font-size:15px;color:#a8a29e}
+  .idag b{color:#fff}
+  .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+
+  section{padding:72px 0}
+  h2{font-size:clamp(26px,4vw,36px);font-weight:800;margin-bottom:8px}
+  .under{color:var(--mjuk);margin-bottom:32px;font-size:17px}
+
+  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .ratt{border:1px solid var(--linje);border-radius:14px;padding:24px;background:#fff}
+  .ratt .tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--glod2);background:var(--gradde);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+  .ratt h3{font-size:21px;margin-bottom:6px}
+  .ratt p{color:var(--mjuk)}
+  .ratt .pris{margin-top:14px;font-weight:700;color:var(--mjuk);font-size:15px}
+  .not{margin-top:18px;font-size:14px;color:var(--mjuk)}
+
+  .grad{background:var(--gradde)}
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  @media(max-width:760px){.tva{grid-template-columns:1fr}}
+  table.tider{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linje)}
+  table.tider td{padding:13px 18px;border-bottom:1px solid var(--linje);font-size:16px}
+  table.tider tr:last-child td{border-bottom:0}
+  table.tider td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  table.tider tr.nu td{background:var(--gradde);font-weight:700}
+  .info-kort{background:#fff;border:1px solid var(--linje);border-radius:14px;padding:24px}
+  .info-kort .rad{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--linje)}
+  .info-kort .rad:last-child{border-bottom:0}
+  .ikon{font-size:22px;width:28px;text-align:center}
+  .info-kort small{display:block;color:var(--mjuk);font-size:13px}
+  .info-kort a{font-weight:700;text-decoration:none;color:var(--glod2)}
+
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  blockquote{background:var(--kol2);color:#e7e5e4;border-radius:14px;padding:26px;font-size:17px}
+  blockquote .stjarnor{display:block;margin-bottom:10px}
+  blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:#a8a29e}
+  .snitt{display:flex;align-items:baseline;gap:12px;margin-bottom:28px}
+  .snitt .tal{font-size:54px;font-weight:800;line-height:1}
+
+  footer{background:var(--kol);color:#a8a29e;padding:36px 0;font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  footer b{color:#fff}
+
+  .ring-flyt{display:none}
+  @media(max-width:640px){
+    .ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+    footer{padding-bottom:90px}
+  }
+</style>
+</head>
+<body>
+
+<div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för Pizzeria Alanya, inte deras officiella sida.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="logo">Pizzeria <span>Alanya</span></a>
+    <nav>
+      <a href="#meny">Meny</a>
+      <a href="#tider">Öppettider</a>
+      <a href="#omdomen" class="dold-mobil">Omdömen</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="betyg"><span class="stjarnor">★★★★☆</span> 3,9 av 5 · 112 omdömen på Google</span>
+    <h1>Pizza att <em>ta med</em> på Östra Kyrkogatan</h1>
+    <p class="lead">Goda pizzor och skrovmål, gjorda av trevlig och snabb personal. Ring och beställ, så är maten klar när du kommer.</p>
+    <div class="knappar">
+      <a class="knapp primar" href="tel:+4690141500">📞 Ring och best&auml;ll</a>
+      <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=Pizzeria%20Alanya%20%C3%96stra%20Kyrkogatan%2067%20903%2043%20Ume%C3%A5" target="_blank" rel="noopener">Hitta hit</a>
+    </div>
+    <p class="idag" id="idag"></p>
+  </div>
+</section>
+
+<section id="meny">
+  <div class="wrap">
+    <h2>Det här är vi kända för</h2>
+    <p class="under">Det våra gäster återkommer för.</p>
+    <div class="meny">
+      <div class="ratt">
+        <span class="tag">Specialitet</span>
+        <h3>Pizzor</h3>
+        <p>Goda pizzor som gästerna kommer tillbaka för.</p>
+        <p class="pris">Pris: fylls i</p>
+      </div>
+      <div class="ratt">
+        <span class="tag">Favorit</span>
+        <h3>Skrovmål</h3>
+        <p>Rejält och mättande när hungern är stor.</p>
+        <p class="pris">Pris: fylls i</p>
+      </div>
+      <div class="ratt">
+        <span class="tag">Ta med</span>
+        <h3>Avhämtning</h3>
+        <p>Ring och beställ innan, så är maten klar när du kommer.</p>
+        <p class="pris">Pris: fylls i</p>
+      </div>
+    </div>
+    <p class="not">I det färdiga förslaget fylls hela menyn och alla priser i.</p>
+  </div>
+</section>
+
+<section id="tider" class="grad">
+  <div class="wrap tva">
+    <div>
+      <h2>Öppettider</h2>
+      <p class="under">Kvällar på vardagar, från lunch på helgen.</p>
+      <table class="tider" id="tidtabell">
+        <tr data-dag="1"><td>Måndag</td><td>15:30–20</td></tr>
+        <tr data-dag="2"><td>Tisdag</td><td>15:30–19:30</td></tr>
+        <tr data-dag="3"><td>Onsdag</td><td>15:30–19:30</td></tr>
+        <tr data-dag="4"><td>Torsdag</td><td>15:30–19:30</td></tr>
+        <tr data-dag="5"><td>Fredag</td><td>15:30–19:30</td></tr>
+        <tr data-dag="6"><td>Lördag</td><td>12–20</td></tr>
+        <tr data-dag="0"><td>Söndag</td><td>12–20</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>Hitta hit</h2>
+      <p class="under">På Östra Kyrkogatan i centrala Umeå.</p>
+      <div class="info-kort">
+        <div class="rad"><div class="ikon"></div><div><small>Adress</small>Östra Kyrkogatan 67<br>903 43 Umeå<br><a href="https://www.google.com/maps/search/?api=1&query=Pizzeria%20Alanya%20%C3%96stra%20Kyrkogatan%2067%20903%2043%20Ume%C3%A5" target="_blank" rel="noopener">Öppna i kartan →</a></div></div>
+        <div class="rad"><div class="ikon">📞</div><div><small>Telefon</small><a href="tel:+4690141500">090-14 15 00</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="omdomen">
+  <div class="wrap">
+    <h2>Vad gästerna säger</h2>
+    <div class="snitt"><span class="tal">3,9</span><span><span class="stjarnor">★★★★☆</span><br><span style="color:var(--mjuk)">112 omdömen på Google</span></span></div>
+    <div class="omdomen">
+      <blockquote><span class="stjarnor">★★★★★</span>&quot;Det här stället kan jag verkligen rekommendera, trevlig personal och goda pizzor.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+      <blockquote><span class="stjarnor">★★★★★</span>&quot;Det är världens goaste pizzor och skrovmål ja allt smakar super bra. Trevlig och snabb personal som gör så god mat.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+      <blockquote><span class="stjarnor">★★★★★</span>&quot;Riktigt rena bord och riktigt god pizza.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Pizzeria Alanya</b> · Östra Kyrkogatan 67, 903 43 Umeå &middot; <a href="tel:+4690141500">090-14 15 00</a></div>
+    <div>Förslag på ny hemsida</div>
+  </div>
+</footer>
+
+<a class="knapp primar ring-flyt" href="tel:+4690141500">📞 Ring och best&auml;ll</a>
+
+<script>
+  (function(){
+    // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
+    var tider={1:[15.5,20],2:[15.5,19.5],3:[15.5,19.5],4:[15.5,19.5],5:[15.5,19.5],6:[12,20],0:[12,20]};
+    function kl(x){x=x%24;var h=Math.floor(x),m=Math.round((x-h)*60);return (h<10?'0':'')+h+(m?':'+(m<10?'0':'')+m:'');}
+    var nu=new Date(), dag=nu.getDay(), h=nu.getHours()+nu.getMinutes()/60;
+    var rad=document.querySelector('#tidtabell tr[data-dag="'+dag+'"]');
+    if(rad) rad.className='nu';
+    var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
+    if(igar && igar[1]>24 && h<igar[1]-24){
+      el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
+    } else if(t && h>=t[0] && h<t[1]){
+      el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(t[1]);
+    } else {
+      var n=dag, steg=0;
+      do{ n=(n+1)%7; steg++; } while(!tider[n] && steg<7);
+      var namn=['söndag','måndag','tisdag','onsdag','torsdag','fredag','lördag'];
+      var oppnar=(t && h<t[0]) ? 'idag kl. '+kl(t[0]) : (steg===1?'i morgon':namn[n])+' kl. '+kl(tider[n][0]);
+      el.innerHTML='<span class="prick" style="background:#ef4444"></span><b>Stängt just nu</b> · öppnar '+oppnar;
+    }
+  })();
+</script>
+</body>
+</html>
