@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hårbolaget Zarah & Jeanette – frisör på Storgatan i Lycksele (förslag)</title>
+<meta name="description" content="Hårbolaget Zarah & Jeanette på Storgatan i Lycksele. Klippning, färg och hårvårdsprodukter. Ring och boka tid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--papper:#faf6ef;--papper2:#f2ebdf;--brun:#3b2f2a;--mjuk:#7c6a5f;--oliv:#5b6b2f;--terra:#c2562e;--linje:#e4d9c8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--papper);color:var(--brun);line-height:1.6}
+  h1,h2,h3,.logo{font-family:Fraunces,Georgia,serif}
+  a{color:inherit}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+  .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
+
+  header.top{text-align:center;padding:26px 0 14px;border-bottom:1px solid var(--linje)}
+  .logo{font-size:34px;font-weight:700;text-decoration:none;font-style:italic;color:var(--oliv)}
+  .logo span{color:var(--terra);font-style:normal}
+  .undertitel{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--mjuk);margin-top:2px}
+  nav{margin-top:12px}
+  nav a{color:var(--mjuk);text-decoration:none;margin:0 12px;font-size:15px}
+  nav a:hover{color:var(--terra)}
+
+  .hero{padding:64px 0}
+  .hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:44px;align-items:center}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
+  .hero h1{font-size:clamp(38px,6vw,60px);line-height:1.05;font-weight:700;margin-bottom:18px}
+  .hero h1 em{color:var(--terra)}
+  .lead{font-size:18px;color:var(--mjuk);max-width:520px}
+  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none}
+  .knapp.primar{background:var(--oliv);color:#fff}
+  .knapp.primar:hover{background:#46531f}
+  .knapp.sekundar{border:1.5px solid var(--brun)}
+  .skylt{background:#fff;border:1px solid var(--linje);border-radius:22px;padding:30px;box-shadow:0 18px 40px -24px rgba(59,47,42,.35);transform:rotate(1.5deg)}
+  .skylt .tal{font-family:Fraunces,Georgia,serif;font-size:72px;line-height:1;color:var(--oliv)}
+  .stjarnor{color:#d97706;letter-spacing:2px}
+  .skylt p{color:var(--mjuk);margin-top:6px}
+  .skylt hr{border:0;border-top:1px dashed var(--linje);margin:18px 0}
+  .idag{font-size:15px}
+  .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+
+  section{padding:64px 0}
+  h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:6px}
+  .under{color:var(--mjuk);margin-bottom:28px}
+
+  .menykort{background:#fff;border:1px solid var(--linje);border-radius:22px;padding:34px 38px;max-width:720px}
+  .menylista{list-style:none}
+  .menylista li{padding:16px 0;border-bottom:1px dashed var(--linje)}
+  .menylista li:last-child{border-bottom:0}
+  .menylista .rad1{display:flex;align-items:baseline;gap:10px}
+  .menylista .namn{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:700}
+  .menylista .linje{flex:1;border-bottom:2px dotted #cbbba6;transform:translateY(-5px)}
+  .menylista .pris{color:var(--terra);font-weight:600;font-size:14px;white-space:nowrap}
+  .menylista p{color:var(--mjuk);margin-top:4px}
+  .not{margin-top:16px;font-size:14px;color:var(--mjuk)}
+
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:780px){.tva{grid-template-columns:1fr}}
+  .ruta{background:var(--papper2);border-radius:22px;padding:30px}
+  table.tider{width:100%;border-collapse:collapse}
+  table.tider td{padding:9px 0;border-bottom:1px solid var(--linje)}
+  table.tider td:last-child{text-align:right}
+  table.tider tr.nu td{color:var(--terra);font-weight:700}
+  .info-kort .rad{display:flex;gap:12px;padding:10px 0}
+  .ikon{width:24px}
+  .info-kort small{display:block;color:var(--mjuk);font-size:13px}
+  .info-kort a{color:var(--oliv);font-weight:600;text-decoration:none}
+
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+  blockquote{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:20px;line-height:1.45;position:relative;padding-top:34px}
+  blockquote:before{content:"\201C";position:absolute;top:-16px;left:-4px;font-size:80px;color:var(--terra);opacity:.5;font-style:normal}
+  blockquote .stjarnor{display:block;font-style:normal;font-size:14px;margin-bottom:8px}
+  blockquote cite{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:13px;color:var(--mjuk);margin-top:10px}
+  .snitt{display:none}
+
+  footer{background:var(--oliv);color:#e7ecd6;padding:34px 0;font-size:14px;text-align:center}
+  footer b{color:#fff}
+  .ring-flyt{display:none}
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)} footer{padding-bottom:90px}}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för Hårbolaget Zarah & Jeanette, inte deras officiella sida.</div>
+
+<header class="top">
+  <a href="#" class="logo">Hårbolaget <span>Zarah &amp; Jeanette</span></a>
+  <div class="undertitel">Frisörsalong · Lycksele</div>
+  <nav><a href="#meny">Tjänster</a><a href="#tider">Öppettider</a><a href="#omdomen">Omdömen</a></nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Alltid bra klippning <em>i Lycksele</em></h1>
+      <p class="lead">Frisörsalong på Storgatan med professionell personal som tar väl hand om dig. Klippning, färg och hårvårdsprodukter. Ring och boka en tid.</p>
+      <div class="knappar">
+      <a class="knapp primar" href="tel:+4695015855">📞 Ring och boka tid</a>
+      <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=H%C3%A5rbolaget%20Zarah%20%26%20Jeanette%20Storgatan%2042E%20921%2031%20Lycksele" target="_blank" rel="noopener">Hitta hit</a>
+      </div>
+    </div>
+    <div class="skylt">
+      <div class="tal">4,8</div>
+      <span class="stjarnor">★★★★★</span>
+      <p>24 omdömen på Google</p>
+      <hr>
+      <p class="idag" id="idag"></p>
+    </div>
+  </div>
+</section>
+
+<section id="meny">
+  <div class="wrap">
+    <h2>Våra tjänster</h2>
+    <p class="under">Det våra kunder återkommer för.</p>
+    <div class="menykort">
+      <ul class="menylista">
+        <li><div class="rad1"><span class="namn">Klippning</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Klippning för dam och herr, med bra service varje gång.</p></li>
+        <li><div class="rad1"><span class="namn">Färg och slingor</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Ny färg eller fräscha slingor, efter dina önskemål.</p></li>
+        <li><div class="rad1"><span class="namn">Hårvårdsprodukter</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Produkter för att håret ska må bra även hemma.</p></li>
+      </ul>
+    </div>
+    <p class="not">I det färdiga förslaget fylls alla tjänster och priser i.</p>
+  </div>
+</section>
+
+<section id="tider">
+  <div class="wrap tva">
+    <div class="ruta">
+      <h2>Öppettider</h2>
+      <p class="under">Ring för att boka tid. Öppettiderna fylls i på den färdiga sidan.</p>
+      <table class="tider" id="tidtabell">
+        <tr data-dag="9"><td>Vardagar</td><td>Fylls i</td></tr>
+        <tr data-dag="8"><td>Helger</td><td>Fylls i</td></tr>
+      </table>
+    </div>
+    <div class="ruta">
+      <h2>Hitta hit</h2>
+      <p class="under">På Storgatan i centrala Lycksele.</p>
+      <div class="info-kort">
+        <div class="rad"><div class="ikon"></div><div><small>Adress</small>Storgatan 42E<br>921 31 Lycksele<br><a href="https://www.google.com/maps/search/?api=1&query=H%C3%A5rbolaget%20Zarah%20%26%20Jeanette%20Storgatan%2042E%20921%2031%20Lycksele" target="_blank" rel="noopener">Öppna i kartan →</a></div></div>
+        <div class="rad"><div class="ikon">📞</div><div><small>Telefon</small><a href="tel:+4695015855">0950-158 55</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="omdomen">
+  <div class="wrap">
+    <h2>Vad kunderna säger</h2>
+    <p class="under">4,8 av 5 i snitt, från 24 omdömen på Google.</p>
+    <div class="omdomen">
+      <blockquote><span class="stjarnor">★★★★★</span>&quot;Mycket trevligt! Väl omhändertagande och professionell personal!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+      <blockquote><span class="stjarnor">★★★★★</span>&quot;Alltid bra service och klippning!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+      <blockquote><span class="stjarnor">★★★★☆</span>&quot;Hårresande bra!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><b>Hårbolaget Zarah & Jeanette</b> · Storgatan 42E, 921 31 Lycksele &middot; <a href="tel:+4695015855">0950-158 55</a><br>Förslag på ny hemsida</div>
+</footer>
+<a class="knapp primar ring-flyt" href="tel:+4695015855">📞 Ring och boka tid</a>
+<script>
+  (function(){
+    // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
+    var tider={};
+    function kl(x){x=x%24;var h=Math.floor(x),m=Math.round((x-h)*60);return (h<10?'0':'')+h+(m?':'+(m<10?'0':'')+m:'');}
+    var nu=new Date(), dag=nu.getDay(), h=nu.getHours()+nu.getMinutes()/60;
+    var rad=document.querySelector('#tidtabell tr[data-dag="'+dag+'"]');
+    if(rad) rad.className='nu';
+    var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
+    if(!el) return;
+    if(!Object.keys(tider).length){ el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Tidsbokning via telefon</b>'; return; }
+    if(igar && igar[1]>24 && h<igar[1]-24){
+      el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
+    } else if(t && h>=t[0] && h<t[1]){
+      el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(t[1]);
+    } else {
+      var n=dag, steg=0;
+      do{ n=(n+1)%7; steg++; } while(!tider[n] && steg<7);
+      var namn=['söndag','måndag','tisdag','onsdag','torsdag','fredag','lördag'];
+      var oppnar=(t && h<t[0]) ? 'idag kl. '+kl(t[0]) : (steg===1?'i morgon':namn[n])+' kl. '+kl(tider[n][0]);
+      el.innerHTML='<span class="prick" style="background:#ef4444"></span><b>Stängt just nu</b> · öppnar '+oppnar;
+    }
+  })();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dead Head – frisör, makeup och naglar i Lycksele (förslag)</title>
+<meta name="description" content="Dead Head på Järnvägsgatan i Lycksele. Frisör, makeup och naglar. Ring och boka tid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{--svart:#0a0a0a;--svart2:#171717;--gul:#facc15;--gron:#22c55e;--gra:#a3a3a3;--linje:#262626}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--svart);color:#fafafa;line-height:1.55}
+  h1,h2,h3,.logo,.nr,.stamp{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.5px;font-weight:400}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
+
+  header.top{background:var(--gul);color:var(--svart)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+  .logo{font-size:26px;text-decoration:none}
+  .logo span{color:var(--svart);-webkit-text-stroke:0;opacity:.6}
+  nav a{text-decoration:none;margin-left:20px;font-weight:700;font-size:14px;text-transform:uppercase}
+  @media(max-width:640px){nav .dold-mobil{display:none}}
+
+  .hero{position:relative;padding:70px 0 90px;overflow:hidden;border-bottom:4px solid var(--gul)}
+  .hero h1{font-size:clamp(48px,10vw,112px);line-height:.95;max-width:820px}
+  .hero h1 em{font-style:normal;color:var(--gul);display:block}
+  .lead{color:var(--gra);font-size:18px;max-width:520px;margin-top:22px}
+  .betyg{display:inline-block;border:1px solid var(--linje);padding:6px 12px;font-size:14px;margin-bottom:20px}
+  .stjarnor{color:var(--gul);letter-spacing:1px}
+  .stamp{position:absolute;right:6%;top:60px;width:170px;height:170px;border-radius:50%;background:var(--gron);color:var(--svart);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(12deg);font-size:22px;line-height:1.05;box-shadow:0 0 0 6px var(--svart),0 0 0 9px var(--gron)}
+  .stamp b{font-size:46px;font-weight:400}
+  @media(min-width:1101px){.hero h1{padding-right:200px}}
+  @media(max-width:1100px){.stamp{position:static;transform:rotate(-4deg);margin-top:30px;width:140px;height:140px;font-size:18px}.stamp b{font-size:36px}}
+  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:15px;letter-spacing:.5px}
+  .knapp.primar{background:var(--gul);color:var(--svart)}
+  .knapp.primar:hover{background:#fde047}
+  .knapp.sekundar{border:2px solid #fafafa}
+  .idag{margin-top:20px;color:var(--gra)}
+  .idag b{color:#fff}
+  .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+
+  section{padding:76px 0}
+  h2{font-size:clamp(34px,6vw,58px);line-height:1}
+  .under{color:var(--gra);margin:10px 0 36px}
+
+  .nr-lista{display:grid;gap:0}
+  .nr-ratt{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--linje);align-items:start}
+  .nr-ratt:last-child{border-bottom:1px solid var(--linje)}
+  .nr{font-size:64px;line-height:.9;color:var(--gul)}
+  .nr-ratt h3{font-size:32px;line-height:1}
+  .nr-ratt p{color:var(--gra);margin-top:6px}
+  .nr-ratt .pris{color:var(--gron);font-weight:700;margin-top:10px}
+  .not{margin-top:16px;font-size:14px;color:var(--gra)}
+
+  .tva{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
+  @media(max-width:780px){.tva{grid-template-columns:1fr}}
+  table.tider{width:100%;border-collapse:collapse;font-size:18px}
+  table.tider td{padding:14px 0;border-bottom:1px solid var(--linje)}
+  table.tider td:last-child{text-align:right;font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px}
+  table.tider tr.nu td{color:var(--gul)}
+  .info-kort{background:var(--svart2);padding:26px;border-left:4px solid var(--gul)}
+  .info-kort .rad{display:flex;gap:12px;padding:12px 0}
+  .ikon{width:26px}
+  .info-kort small{display:block;color:var(--gra);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+  .info-kort a{color:var(--gul);font-weight:700;text-decoration:none}
+
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  blockquote{background:var(--gul);color:var(--svart);padding:26px;font-size:18px;font-weight:600;transform:rotate(-1deg)}
+  blockquote:nth-child(2){transform:rotate(1deg);background:var(--gron)}
+  blockquote .stjarnor{color:var(--svart);display:block;margin-bottom:10px}
+  blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:13px;font-weight:400;opacity:.7}
+
+  footer{border-top:4px solid var(--gul);padding:34px 0;color:var(--gra);font-size:14px}
+  footer b{color:#fff}
+  .ring-flyt{display:none}
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20}footer{padding-bottom:90px}}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för Dead Head, inte deras officiella sida.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="logo">Dead <span>Head</span></a>
+    <nav><a href="#meny">Tjänster</a><a href="#tider">Tider</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="betyg"><span class="stjarnor">★★★★★</span> 4,9 av 5 · 14 omdömen på Google</span>
+    <h1>Hår, makeup och naglar <em>i Lycksele</em></h1>
+    <p class="lead">Frisörsalong på Järnvägsgatan med glada och duktiga frisörer. Klippning, färg, makeup och naglar under samma tak. Ring och boka en tid som passar dig.</p>
+    <div class="knappar">
+      <a class="knapp primar" href="tel:+4695010950">📞 Ring och boka tid</a>
+      <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=Dead%20Head%20J%C3%A4rnv%C3%A4gsgatan%2017%20b%20921%2031%20Lycksele" target="_blank" rel="noopener">Hitta hit</a>
+    </div>
+    <p class="idag" id="idag"></p>
+    <div class="stamp">Hår · Makeup<b>+</b>Naglar</div>
+  </div>
+</section>
+
+<section id="meny">
+  <div class="wrap">
+    <h2>Våra tjänster</h2>
+    <p class="under">Allt för hår, ansikte och händer.</p>
+    <div class="nr-lista">
+      <div class="nr-ratt"><span class="nr">01</span><div><h3>Hår</h3><p>Klippning, färg och styling hos duktiga frisörer.</p><p class="pris">Pris: fylls i</p></div></div>
+      <div class="nr-ratt"><span class="nr">02</span><div><h3>Makeup</h3><p>Makeup inför fest, bröllop eller en helt vanlig dag.</p><p class="pris">Pris: fylls i</p></div></div>
+      <div class="nr-ratt"><span class="nr">03</span><div><h3>Naglar</h3><p>Snygga naglar som håller.</p><p class="pris">Pris: fylls i</p></div></div>
+    </div>
+    <p class="not">I det färdiga förslaget fylls alla tjänster och priser i.</p>
+  </div>
+</section>
+
+<section id="tider" style="background:var(--svart2)">
+  <div class="wrap tva">
+    <div>
+      <h2>Öppettider</h2>
+      <p class="under">Ring för att boka tid. Öppettiderna fylls i på den färdiga sidan.</p>
+      <table class="tider" id="tidtabell">
+        <tr data-dag="9"><td>Vardagar</td><td>Fylls i</td></tr>
+        <tr data-dag="8"><td>Helger</td><td>Fylls i</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>Hitta hit</h2>
+      <p class="under">På Järnvägsgatan i centrala Lycksele.</p>
+      <div class="info-kort">
+        <div class="rad"><div class="ikon"></div><div><small>Adress</small>Järnvägsgatan 17 b<br>921 31 Lycksele<br><a href="https://www.google.com/maps/search/?api=1&query=Dead%20Head%20J%C3%A4rnv%C3%A4gsgatan%2017%20b%20921%2031%20Lycksele" target="_blank" rel="noopener">Öppna i kartan →</a></div></div>
+        <div class="rad"><div class="ikon">📞</div><div><small>Telefon</small><a href="tel:+4695010950">0950-109 50</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="omdomen">
+  <div class="wrap">
+    <h2>Vad kunderna säger</h2>
+    <p class="under">4,9 av 5 från 14 omdömen på Google.</p>
+    <div class="omdomen">
+      <blockquote><span class="stjarnor">★★★★★</span>&quot;Trevliga glada frisörer som är duktiga på sitt jobb.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+      <blockquote><span class="stjarnor">★★★★★</span>&quot;Underbart!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+      <blockquote><span class="stjarnor">★★★★☆</span>&quot;Bra ställe.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><b>Dead Head</b> · Järnvägsgatan 17 b, 921 31 Lycksele &middot; <a href="tel:+4695010950">0950-109 50</a> · Förslag på ny hemsida</div>
+</footer>
+<a class="knapp primar ring-flyt" href="tel:+4695010950">📞 Ring och boka tid</a>
+<script>
+  (function(){
+    // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
+    var tider={};
+    function kl(x){x=x%24;var h=Math.floor(x),m=Math.round((x-h)*60);return (h<10?'0':'')+h+(m?':'+(m<10?'0':'')+m:'');}
+    var nu=new Date(), dag=nu.getDay(), h=nu.getHours()+nu.getMinutes()/60;
+    var rad=document.querySelector('#tidtabell tr[data-dag="'+dag+'"]');
+    if(rad) rad.className='nu';
+    var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
+    if(!el) return;
+    if(!Object.keys(tider).length){ el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Tidsbokning via telefon</b>'; return; }
+    if(igar && igar[1]>24 && h<igar[1]-24){
+      el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
+    } else if(t && h>=t[0] && h<t[1]){
+      el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(t[1]);
+    } else {
+      var n=dag, steg=0;
+      do{ n=(n+1)%7; steg++; } while(!tider[n] && steg<7);
+      var namn=['söndag','måndag','tisdag','onsdag','torsdag','fredag','lördag'];
+      var oppnar=(t && h<t[0]) ? 'idag kl. '+kl(t[0]) : (steg===1?'i morgon':namn[n])+' kl. '+kl(tider[n][0]);
+      el.innerHTML='<span class="prick" style="background:#ef4444"></span><b>Stängt just nu</b> · öppnar '+oppnar;
+    }
+  })();
+</script>
+
+</body>
+</html>

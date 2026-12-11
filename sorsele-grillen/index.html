@@ -103,7 +103,7 @@
     <h1>Pizza och grill <em>mitt i Sorsele</em></h1>
     <p class="lead">Pizza, hamburgare och grillmat på Södra Esplanaden. Öppet alla dagar, från 10:30 på vardagar. Ring och beställ, så är maten klar när du kommer.</p>
     <div class="knappar">
-      <a class="knapp primar" href="tel:+4695210432">📞 Ring och best&auml;ll</a>
+      <a class="knapp primar" href="tel:+4695210432">📞 Ring och beställ</a>
       <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=Sorsele%20Grillen%20och%20pizzeria%20S%C3%B6dra%20Esplanaden%206%20924%2031%20Sorsele" target="_blank" rel="noopener">Hitta hit</a>
     </div>
     <p class="idag" id="idag"></p>
@@ -192,7 +192,7 @@
 <footer>
   <div class="wrap"><b>Sorsele Grillen och pizzeria</b> · Södra Esplanaden 6, 924 31 Sorsele &middot; <a href="tel:+4695210432">0952-104 32</a><br>Förslag på ny hemsida</div>
 </footer>
-<a class="knapp primar ring-flyt" href="tel:+4695210432">📞 Ring och best&auml;ll</a>
+<a class="knapp primar ring-flyt" href="tel:+4695210432">📞 Ring och beställ</a>
 <script>
   (function(){
     // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
@@ -203,6 +203,7 @@
     if(rad) rad.className='nu';
     var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
     if(!el) return;
+    if(!Object.keys(tider).length){ el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Tidsbokning via telefon</b>'; return; }
     if(igar && igar[1]>24 && h<igar[1]-24){
       el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
     } else if(t && h>=t[0] && h<t[1]){

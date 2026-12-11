@@ -98,7 +98,7 @@
     <h1>Lunch och middag mitt i <em>Robertsfors</em></h1>
     <p class="lead">Restaurang och bar på Storgatan. God mat, trevlig personal och mysig inredning. Lunch på vardagar och öppet alla dagar i veckan.</p>
     <div class="knappar">
-      <a class="knapp primar" href="tel:+4693462020">📞 Ring och best&auml;ll</a>
+      <a class="knapp primar" href="tel:+4693462020">📞 Ring och beställ</a>
       <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=Palma%20Restaurang%20%26%20Bar%20Storgatan%2022%20915%2031%20Robertsfors" target="_blank" rel="noopener">Hitta hit</a>
     </div>
     <p class="idag" id="idag"></p>
@@ -160,7 +160,7 @@
 <footer>
   <div class="wrap"><b>Palma Restaurang & Bar</b> · Storgatan 22, 915 31 Robertsfors &middot; <a href="tel:+4693462020">0934-620 20</a> · Förslag på ny hemsida</div>
 </footer>
-<a class="knapp primar ring-flyt" href="tel:+4693462020">📞 Ring och best&auml;ll</a>
+<a class="knapp primar ring-flyt" href="tel:+4693462020">📞 Ring och beställ</a>
 <script>
   (function(){
     // [öppnar, stänger] i timmar. Stänger efter midnatt skrivs som 24+ (t.ex. 27 = kl. 03).
@@ -171,6 +171,7 @@
     if(rad) rad.className='nu';
     var t=tider[dag], igar=tider[(dag+6)%7], el=document.getElementById('idag');
     if(!el) return;
+    if(!Object.keys(tider).length){ el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Tidsbokning via telefon</b>'; return; }
     if(igar && igar[1]>24 && h<igar[1]-24){
       el.innerHTML='<span class="prick" style="background:#22c55e"></span><b>Öppet nu</b> · stänger kl. '+kl(igar[1]);
     } else if(t && h>=t[0] && h<t[1]){
