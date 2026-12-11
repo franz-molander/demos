@@ -8,127 +8,137 @@
 <meta name="description" content="Hårbolaget Zarah & Jeanette på Storgatan i Lycksele. Klippning, färg och hårvårdsprodukter. Ring och boka tid.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  :root{--papper:#faf6ef;--papper2:#f2ebdf;--brun:#3b2f2a;--mjuk:#7c6a5f;--oliv:#5b6b2f;--terra:#c2562e;--linje:#e4d9c8}
+  :root{--accent:#ecc9c1;--accent2:#a35d55;--bg:#fbf6f3;--mork:#2b2220;--mjuk:#7a6f6a;--linje:rgba(0,0,0,.09)}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:Inter,system-ui,sans-serif;background:var(--papper);color:var(--brun);line-height:1.6}
-  h1,h2,h3,.logo{font-family:Fraunces,Georgia,serif}
+  body{font-family:Jost,system-ui,sans-serif;font-weight:300;background:var(--bg);color:var(--mork);line-height:1.7}
+  h1,h2,h3,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
   a{color:inherit}
-  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
-  .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px;font-weight:400}
 
-  header.top{text-align:center;padding:26px 0 14px;border-bottom:1px solid var(--linje)}
-  .logo{font-size:34px;font-weight:700;text-decoration:none;font-style:italic;color:var(--oliv)}
-  .logo span{color:var(--terra);font-style:normal}
-  .undertitel{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--mjuk);margin-top:2px}
-  nav{margin-top:12px}
-  nav a{color:var(--mjuk);text-decoration:none;margin:0 12px;font-size:15px}
-  nav a:hover{color:var(--terra)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+  .logo{font-size:30px;text-decoration:none;letter-spacing:.5px}
+  .logo span{font-style:italic;color:var(--accent2)}
+  nav a{text-decoration:none;margin-left:26px;font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--mjuk)}
+  nav a:hover{color:var(--accent2)}
+  @media(max-width:680px){nav .dold-mobil{display:none} nav a{margin-left:14px}}
 
-  .hero{padding:64px 0}
-  .hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:44px;align-items:center}
-  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
-  .hero h1{font-size:clamp(38px,6vw,60px);line-height:1.05;font-weight:700;margin-bottom:18px}
-  .hero h1 em{color:var(--terra)}
-  .lead{font-size:18px;color:var(--mjuk);max-width:520px}
-  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none}
-  .knapp.primar{background:var(--oliv);color:#fff}
-  .knapp.primar:hover{background:#46531f}
-  .knapp.sekundar{border:1.5px solid var(--brun)}
-  .skylt{background:#fff;border:1px solid var(--linje);border-radius:22px;padding:30px;box-shadow:0 18px 40px -24px rgba(59,47,42,.35);transform:rotate(1.5deg)}
-  .skylt .tal{font-family:Fraunces,Georgia,serif;font-size:72px;line-height:1;color:var(--oliv)}
-  .stjarnor{color:#d97706;letter-spacing:2px}
-  .skylt p{color:var(--mjuk);margin-top:6px}
-  .skylt hr{border:0;border-top:1px dashed var(--linje);margin:18px 0}
-  .idag{font-size:15px}
-  .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  .hero{padding:40px 0 90px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+  .kicker{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--accent2)}
+  .hero h1{font-size:clamp(46px,7vw,82px);line-height:1;margin:14px 0 22px}
+  .hero h1 em{color:var(--accent2)}
+  .lead{font-size:18px;color:var(--mjuk);max-width:480px}
+  .knappar{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:15px 30px;border-radius:999px;font-weight:400;text-decoration:none;letter-spacing:1.5px;text-transform:uppercase;font-size:13px}
+  .knapp.primar{background:var(--mork);color:#fff}
+  .knapp.primar:hover{background:var(--accent2)}
+  .knapp.sekundar{border:1px solid var(--mork)}
+  .idag{margin-top:20px;font-size:14px;color:var(--mjuk)}
+  .prick{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:middle}
+  .bild{position:relative;aspect-ratio:4/5;border-radius:220px 220px 18px 18px;background:linear-gradient(160deg,var(--accent),var(--accent2));overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .bild svg{width:46%;height:auto;stroke:#fff;fill:none;stroke-width:.8;opacity:.9}
+  .bild .betyg{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(255,255,255,.92);border-radius:14px;padding:14px 18px;display:flex;align-items:center;gap:14px}
+  .bild .betyg b{font-family:"Cormorant Garamond",serif;font-size:40px;font-weight:600;line-height:1}
+  .stjarnor{color:#c08a3e;letter-spacing:2px}
 
-  section{padding:64px 0}
-  h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:6px}
-  .under{color:var(--mjuk);margin-bottom:28px}
+  section{padding:84px 0}
+  .rubrik{text-align:center;margin-bottom:46px}
+  h2{font-size:clamp(36px,5vw,54px);line-height:1.1}
+  .under{color:var(--mjuk);margin-top:6px}
+  .ornament{display:block;width:60px;height:1px;background:var(--accent2);margin:18px auto 0}
 
-  .menykort{background:#fff;border:1px solid var(--linje);border-radius:22px;padding:34px 38px;max-width:720px}
-  .menylista{list-style:none}
-  .menylista li{padding:16px 0;border-bottom:1px dashed var(--linje)}
-  .menylista li:last-child{border-bottom:0}
-  .menylista .rad1{display:flex;align-items:baseline;gap:10px}
-  .menylista .namn{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:700}
-  .menylista .linje{flex:1;border-bottom:2px dotted #cbbba6;transform:translateY(-5px)}
-  .menylista .pris{color:var(--terra);font-weight:600;font-size:14px;white-space:nowrap}
-  .menylista p{color:var(--mjuk);margin-top:4px}
-  .not{margin-top:16px;font-size:14px;color:var(--mjuk)}
+  .tjanster{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
+  .tjanst{background:#fff;border-radius:18px;padding:36px 30px;text-align:center;border:1px solid var(--linje)}
+  .ikon-svg{display:inline-flex;width:64px;height:64px;border-radius:50%;background:var(--bg);align-items:center;justify-content:center;margin-bottom:16px}
+  .ikon-svg svg{width:28px;height:28px;stroke:var(--accent2);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .tjanst h3{font-size:26px;margin-bottom:6px;overflow-wrap:anywhere;hyphens:auto}
+  .tjanst p{color:var(--mjuk)}
+  .tjanst .pris{margin-top:14px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent2)}
+  .not{text-align:center;margin-top:22px;font-size:14px;color:var(--mjuk)}
+
+  .boka{background:var(--mork);color:#fff;text-align:center;padding:70px 0}
+  .boka h2{color:#fff}
+  .boka p{color:rgba(255,255,255,.7);margin:10px 0 28px}
+  .boka .knapp.primar{background:#fff;color:var(--mork)}
 
   .tva{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-  @media(max-width:780px){.tva{grid-template-columns:1fr}}
-  .ruta{background:var(--papper2);border-radius:22px;padding:30px}
-  table.tider{width:100%;border-collapse:collapse}
-  table.tider td{padding:9px 0;border-bottom:1px solid var(--linje)}
-  table.tider td:last-child{text-align:right}
-  table.tider tr.nu td{color:var(--terra);font-weight:700}
-  .info-kort .rad{display:flex;gap:12px;padding:10px 0}
+  @media(max-width:760px){.tva{grid-template-columns:1fr}}
+  .ruta{background:#fff;border-radius:18px;padding:34px;border:1px solid var(--linje)}
+  .ruta h2{font-size:38px}
+  table.tider{width:100%;border-collapse:collapse;margin-top:18px}
+  table.tider td{padding:11px 0;border-bottom:1px solid var(--linje)}
+  table.tider td:last-child{text-align:right;color:var(--mjuk)}
+  table.tider tr.nu td{color:var(--accent2);font-weight:500}
+  .info-kort .rad{display:flex;gap:12px;padding:12px 0}
   .ikon{width:24px}
-  .info-kort small{display:block;color:var(--mjuk);font-size:13px}
-  .info-kort a{color:var(--oliv);font-weight:600;text-decoration:none}
+  .info-kort small{display:block;color:var(--mjuk);font-size:12px;letter-spacing:2px;text-transform:uppercase}
+  .info-kort a{color:var(--accent2);text-decoration:none;font-weight:400}
 
-  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
-  blockquote{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:20px;line-height:1.45;position:relative;padding-top:34px}
-  blockquote:before{content:"\201C";position:absolute;top:-16px;left:-4px;font-size:80px;color:var(--terra);opacity:.5;font-style:normal}
-  blockquote .stjarnor{display:block;font-style:normal;font-size:14px;margin-bottom:8px}
-  blockquote cite{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:13px;color:var(--mjuk);margin-top:10px}
-  .snitt{display:none}
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+  blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:24px;line-height:1.4;text-align:center;padding:10px 10px 0}
+  blockquote .stjarnor{display:block;font-style:normal;font-family:Jost,sans-serif;font-size:13px;margin-bottom:12px}
+  blockquote cite{display:block;font-family:Jost,sans-serif;font-style:normal;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mjuk);margin-top:14px}
 
-  footer{background:var(--oliv);color:#e7ecd6;padding:34px 0;font-size:14px;text-align:center}
-  footer b{color:#fff}
+  footer{border-top:1px solid var(--linje);padding:36px 0;text-align:center;font-size:14px;color:var(--mjuk)}
+  footer b{color:var(--mork);font-weight:500}
   .ring-flyt{display:none}
-  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)} footer{padding-bottom:90px}}
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 10px 24px rgba(0,0,0,.25)}footer{padding-bottom:96px}}
 </style>
 </head>
 <body>
 <div class="forslag"><b>Förslag:</b> detta är ett utkast till ny hemsida för Hårbolaget Zarah & Jeanette, inte deras officiella sida.</div>
 
 <header class="top">
-  <a href="#" class="logo">Hårbolaget <span>Zarah &amp; Jeanette</span></a>
-  <div class="undertitel">Frisörsalong · Lycksele</div>
-  <nav><a href="#meny">Tjänster</a><a href="#tider">Öppettider</a><a href="#omdomen">Omdömen</a></nav>
+  <div class="wrap">
+    <a href="#" class="logo">Hårbolaget <span>Zarah &amp; Jeanette</span></a>
+    <nav><a href="#tjanster">Tjänster</a><a href="#tider">Hitta hit</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
+  </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
     <div>
+      <span class="kicker">Frisörsalong i Lycksele</span>
       <h1>Alltid bra klippning <em>i Lycksele</em></h1>
       <p class="lead">Frisörsalong på Storgatan med professionell personal som tar väl hand om dig. Klippning, färg och hårvårdsprodukter. Ring och boka en tid.</p>
       <div class="knappar">
       <a class="knapp primar" href="tel:+4695015855">📞 Ring och boka tid</a>
       <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=H%C3%A5rbolaget%20Zarah%20%26%20Jeanette%20Storgatan%2042E%20921%2031%20Lycksele" target="_blank" rel="noopener">Hitta hit</a>
       </div>
-    </div>
-    <div class="skylt">
-      <div class="tal">4,8</div>
-      <span class="stjarnor">★★★★★</span>
-      <p>24 omdömen på Google</p>
-      <hr>
       <p class="idag" id="idag"></p>
+    </div>
+    <div class="bild">
+      <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>
+      <div class="betyg"><b>4,8</b><span><span class="stjarnor">★★★★★</span><br>24 omdömen på Google</span></div>
     </div>
   </div>
 </section>
 
-<section id="meny">
+<section id="tjanster" style="background:#fff">
   <div class="wrap">
-    <h2>Våra tjänster</h2>
-    <p class="under">Det våra kunder återkommer för.</p>
-    <div class="menykort">
-      <ul class="menylista">
-        <li><div class="rad1"><span class="namn">Klippning</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Klippning för dam och herr, med bra service varje gång.</p></li>
-        <li><div class="rad1"><span class="namn">Färg och slingor</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Ny färg eller fräscha slingor, efter dina önskemål.</p></li>
-        <li><div class="rad1"><span class="namn">Hårvårdsprodukter</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Produkter för att håret ska må bra även hemma.</p></li>
-      </ul>
+    <div class="rubrik"><h2>Våra tjänster</h2><p class="under">Det våra kunder återkommer för.</p><span class="ornament"></span></div>
+    <div class="tjanster">
+      <div class="tjanst"><span class="ikon-svg"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg></span><h3>Klippning</h3><p>Klippning för dam och herr, med bra service varje gång.</p><p class="pris">Pris: fylls i</p></div>
+      <div class="tjanst"><span class="ikon-svg"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 14a3 3 0 0 0 3 3"/></svg></span><h3>Färg och slingor</h3><p>Ny färg eller fräscha slingor, efter dina önskemål.</p><p class="pris">Pris: fylls i</p></div>
+      <div class="tjanst"><span class="ikon-svg"><svg viewBox="0 0 24 24"><path d="M10 2h4v4l2 3v12a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V9l2-3z"/><path d="M8 13h8"/></svg></span><h3>Hårvårdsprodukter</h3><p>Produkter för att håret ska må bra även hemma.</p><p class="pris">Pris: fylls i</p></div>
     </div>
     <p class="not">I det färdiga förslaget fylls alla tjänster och priser i.</p>
   </div>
 </section>
+
+<div class="boka">
+  <div class="wrap">
+    <h2>Dags för en ny frisyr?</h2>
+    <p>Ring oss så hittar vi en tid som passar dig.</p>
+      <a class="knapp primar" href="tel:+4695015855">📞 Ring och boka tid</a>
+      <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=H%C3%A5rbolaget%20Zarah%20%26%20Jeanette%20Storgatan%2042E%20921%2031%20Lycksele" target="_blank" rel="noopener">Hitta hit</a>
+  </div>
+</div>
 
 <section id="tider">
   <div class="wrap tva">
@@ -151,10 +161,9 @@
   </div>
 </section>
 
-<section id="omdomen">
+<section id="omdomen" style="background:#fff">
   <div class="wrap">
-    <h2>Vad kunderna säger</h2>
-    <p class="under">4,8 av 5 i snitt, från 24 omdömen på Google.</p>
+    <div class="rubrik"><h2>Vad kunderna säger</h2><p class="under">4,8 av 5 från 24 omdömen på Google.</p><span class="ornament"></span></div>
     <div class="omdomen">
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Mycket trevligt! Väl omhändertagande och professionell personal!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Alltid bra service och klippning!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>

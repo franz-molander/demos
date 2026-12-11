@@ -8,78 +8,86 @@
 <meta name="description" content="Hårfixarna i Vilhelmina på Volgsjövägen 33A. Dam- och herrfrisering, färg och klippning. Ring och boka tid.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{--orange:#f97316;--orange2:#ea580c;--svart:#111;--vit:#fff;--gradde:#fff4e6;--mjuk:#555;--linje:#f1d9bd}
+  :root{--bg:#f4eee6;--text:#1d1a18;--accent:#c8572f;--yta:#ffffff;--linje:color-mix(in srgb,var(--text) 14%,transparent);--mjuk:color-mix(in srgb,var(--text) 62%,transparent)}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--vit);color:var(--svart);line-height:1.55}
-  h1,h2,h3,.logo,.stampel{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:1px}
+  body{font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:17px}
+  h1,h2,h3,.logo{font-family:Syne,sans-serif;font-weight:800;letter-spacing:-.02em}
   a{color:inherit}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
   .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
 
-  header.top{background:var(--svart);color:#fff}
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-  .logo{font-size:34px;text-decoration:none}
-  .logo span{color:var(--orange)}
-  nav a{text-decoration:none;margin-left:22px;font-weight:700;color:#ddd}
-  nav a:hover{color:var(--orange)}
-  @media(max-width:640px){nav .dold-mobil{display:none}}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+  .logo{font-size:24px;text-decoration:none;text-transform:uppercase}
+  .logo span{color:var(--accent)}
+  nav a{text-decoration:none;margin-left:24px;font-weight:500;font-size:15px}
+  nav a:hover{color:var(--accent)}
+  @media(max-width:640px){nav .dold-mobil{display:none} nav a{margin-left:14px}}
 
-  .hero{background:var(--orange);color:var(--svart);padding:64px 0 74px;position:relative;overflow:hidden}
-  .hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:center}
-  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
-  .hero h1{font-size:clamp(60px,11vw,124px);line-height:.88}
-  .hero h1 em{font-style:normal;color:#fff;-webkit-text-stroke:2px var(--svart)}
-  .lead{font-size:19px;font-weight:600;max-width:520px;margin-top:18px}
-  .betyg{display:inline-block;background:var(--svart);color:#fff;padding:5px 12px;font-size:14px;margin-bottom:16px}
-  .stjarnor{color:#fbbf24;letter-spacing:1px}
-  .stampel{justify-self:center;width:230px;height:230px;border:6px solid var(--svart);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:34px;line-height:.95;transform:rotate(-10deg);background:#fff;box-shadow:10px 10px 0 var(--svart)}
-  .stampel small{font-size:20px;color:var(--orange2)}
-  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;font-weight:800;text-decoration:none;font-size:17px;border:3px solid var(--svart);box-shadow:5px 5px 0 var(--svart)}
-  .knapp.primar{background:var(--svart);color:#fff}
-  .knapp.sekundar{background:#fff}
-  .knapp:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--svart)}
-  .idag{margin-top:20px;font-weight:600}
-  .prick{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle;border:2px solid var(--svart)}
+  .hero{padding:50px 0 70px}
+  .hero .wrap{display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:end}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+  .etikett{display:inline-block;border:1px solid var(--linje);border-radius:999px;padding:6px 16px;font-size:14px;font-weight:500}
+  .hero h1{font-size:clamp(52px,9vw,118px);line-height:.92;margin:22px 0 26px;text-transform:uppercase}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .lead{font-size:19px;color:var(--mjuk);max-width:560px}
+  .knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:16px 28px;border-radius:999px;font-weight:500;text-decoration:none;font-size:16px}
+  .knapp.primar{background:var(--accent);color:#fff}
+  .knapp.sekundar{border:1.5px solid var(--text)}
+  .idag{margin-top:18px;font-size:14px;color:var(--mjuk)}
+  .prick{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:middle}
+  .betyg-cirkel{aspect-ratio:1;border-radius:50%;background:var(--accent);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;max-width:260px;width:100%;justify-self:end}
+  @media(max-width:860px){.betyg-cirkel{justify-self:start;max-width:190px}}
+  .betyg-cirkel b{font-family:Syne,sans-serif;font-size:72px;line-height:1}
+  .betyg-cirkel small{font-size:14px;padding:0 20px}
+  .stjarnor{letter-spacing:2px}
 
-  section{padding:70px 0}
-  h2{font-size:clamp(44px,7vw,72px);line-height:.95}
-  .under{color:var(--mjuk);margin:8px 0 32px;font-size:17px}
+  .band{background:var(--text);color:var(--bg);overflow:hidden;white-space:nowrap;padding:18px 0}
+  .band div{display:inline-block;font-family:Syne,sans-serif;font-weight:800;font-size:28px;text-transform:uppercase;animation:glid 22s linear infinite}
+  .band span{color:var(--accent);margin:0 22px}
+  @keyframes glid{to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){.band div{animation:none}}
 
-  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
-  .ratt{position:relative;background:var(--gradde);padding:28px 26px 24px 44px;clip-path:polygon(22px 0,100% 0,100% 100%,22px 100%,0 50%)}
-  .ratt:before{content:"";position:absolute;left:16px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#fff;border:2px solid var(--orange2)}
-  .ratt .tag{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:var(--orange2)}
-  .ratt h3{font-size:36px;line-height:1;margin:4px 0}
-  .ratt p{color:var(--mjuk)}
-  .ratt .pris{margin-top:10px;font-weight:800;color:var(--svart)}
-  .not{margin-top:18px;font-size:14px;color:var(--mjuk)}
+  section{padding:90px 0}
+  .rubrik{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+  h2{font-size:clamp(38px,6vw,64px);line-height:1;text-transform:uppercase}
+  .under{color:var(--mjuk);max-width:360px}
 
-  .svart{background:var(--svart);color:#fff}
-  .svart .under{color:#aaa}
-  .tva{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-  @media(max-width:780px){.tva{grid-template-columns:1fr}}
-  table.tider{width:100%;border-collapse:collapse;font-size:18px}
-  table.tider td{padding:12px 0;border-bottom:1px solid #333}
-  table.tider td:last-child{text-align:right;font-family:"Bebas Neue",Impact,sans-serif;font-size:26px;letter-spacing:1px}
-  table.tider tr.nu td{color:var(--orange)}
-  .info-kort .rad{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #333}
-  .ikon{width:26px}
-  .info-kort small{display:block;color:#aaa;font-size:13px}
-  .info-kort a{color:var(--orange);font-weight:700;text-decoration:none}
+  .tjanster{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .tjanst{background:var(--yta);border:1px solid var(--linje);border-radius:28px;padding:34px 30px;display:flex;flex-direction:column;min-height:280px;transition:transform .2s}
+  .tjanst:hover{transform:translateY(-4px)}
+  .ikon-svg{width:58px;height:58px;border-radius:18px;background:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:auto}
+  .ikon-svg svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .tjanst h3{font-size:28px;margin-top:30px;text-transform:uppercase;overflow-wrap:anywhere;hyphens:auto}
+  .tjanst p{color:var(--mjuk)}
+  .tjanst .pris{margin-top:14px;font-weight:500;color:var(--accent)}
+  .not{margin-top:24px;font-size:14px;color:var(--mjuk)}
 
-  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
-  blockquote{position:relative;background:var(--gradde);border:3px solid var(--svart);border-radius:18px;padding:24px;font-size:18px;font-weight:600}
-  blockquote:after{content:"";position:absolute;left:34px;bottom:-18px;width:26px;height:26px;background:var(--gradde);border-right:3px solid var(--svart);border-bottom:3px solid var(--svart);transform:rotate(45deg)}
-  blockquote .stjarnor{display:block;margin-bottom:8px;color:var(--orange2)}
-  blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:13px;font-weight:400;color:var(--mjuk)}
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:760px){.tva{grid-template-columns:1fr}}
+  .ruta{background:var(--yta);border:1px solid var(--linje);border-radius:28px;padding:34px}
+  .ruta h2{font-size:36px}
+  table.tider{width:100%;border-collapse:collapse;margin-top:16px}
+  table.tider td{padding:11px 0;border-bottom:1px solid var(--linje)}
+  table.tider td:last-child{text-align:right;color:var(--mjuk)}
+  table.tider tr.nu td{color:var(--accent);font-weight:500}
+  .info-kort .rad{display:flex;gap:12px;padding:12px 0}
+  .ikon{width:24px}
+  .info-kort small{display:block;color:var(--mjuk);font-size:13px}
+  .info-kort a{color:var(--accent);font-weight:500;text-decoration:none}
 
-  footer{background:var(--orange);padding:30px 0;font-size:14px;font-weight:600}
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  blockquote{border-top:3px solid var(--accent);padding-top:22px;font-size:22px;line-height:1.4;font-weight:500}
+  blockquote .stjarnor{display:block;color:var(--accent);font-size:15px;margin-bottom:10px}
+  blockquote cite{display:block;font-style:normal;font-size:14px;font-weight:400;color:var(--mjuk);margin-top:12px}
+
+  footer{border-top:1px solid var(--linje);padding:34px 0;font-size:14px;color:var(--mjuk)}
+  footer b{color:var(--text)}
   .ring-flyt{display:none}
-  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20}footer{padding-bottom:90px}}
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 10px 24px rgba(0,0,0,.3)}footer{padding-bottom:96px}}
 </style>
 </head>
 <body>
@@ -88,14 +96,14 @@
 <header class="top">
   <div class="wrap">
     <a href="#" class="logo">Hår<span>fixarna</span></a>
-    <nav><a href="#meny">Tjänster</a><a href="#tider">Öppettider</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
+    <nav><a href="#tjanster">Tjänster</a><a href="#tider">Hitta hit</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="betyg"><span class="stjarnor">★★★★☆</span> 4,3 av 5 · 13 omdömen på Google</span>
+      <span class="etikett">Dam &amp; herr · Vilhelmina</span>
       <h1>Frisören som <em>förstår dig</em></h1>
       <p class="lead">Dam- och herrfrisering på Volgsjövägen i Vilhelmina. Trevliga och kunniga frisörer som ger förslag och lyssnar på hur du vill ha det.</p>
       <div class="knappar">
@@ -104,41 +112,27 @@
       </div>
       <p class="idag" id="idag"></p>
     </div>
-    <div class="stampel"><small>Välkommen</small>Dam &amp;<br>herr<small>i Vilhelmina</small></div>
+    <div class="betyg-cirkel"><b>4,3</b><span class="stjarnor">★★★★☆</span><small>13 omdömen på Google</small></div>
   </div>
 </section>
 
-<section id="meny">
+<div class="band" aria-hidden="true"><div>Damklippning<span>/</span>Herrklippning<span>/</span>Färgning<span>/</span>Damklippning<span>/</span>Herrklippning<span>/</span>Färgning<span>/</span></div></div>
+
+<section id="tjanster">
   <div class="wrap">
-    <h2>Våra tjänster</h2>
-    <p class="under">Det våra kunder återkommer för.</p>
-    <div class="meny">
-      <div class="ratt">
-        <span class="tag">Dam</span>
-        <h3>Damklippning</h3>
-        <p>Klippning och styling, med förslag som passar just dig.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Herr</span>
-        <h3>Herrklippning</h3>
-        <p>Snabb och snygg klippning för herrar.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Färg</span>
-        <h3>Färgning</h3>
-        <p>Färg som blir som du har tänkt dig.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
+    <div class="rubrik"><h2>Våra tjänster</h2><p class="under">Det våra kunder återkommer för.</p></div>
+    <div class="tjanster">
+      <div class="tjanst"><span class="ikon-svg"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg></span><h3>Damklippning</h3><p>Klippning och styling, med förslag som passar just dig.</p><p class="pris">Pris: fylls i</p></div>
+      <div class="tjanst"><span class="ikon-svg"><svg viewBox="0 0 24 24"><path d="M3 7h18v4H3z"/><path d="M5 11v7M8 11v7M11 11v7M14 11v7M17 11v7M20 11v7"/></svg></span><h3>Herrklippning</h3><p>Snabb och snygg klippning för herrar.</p><p class="pris">Pris: fylls i</p></div>
+      <div class="tjanst"><span class="ikon-svg"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 14a3 3 0 0 0 3 3"/></svg></span><h3>Färgning</h3><p>Färg som blir som du har tänkt dig.</p><p class="pris">Pris: fylls i</p></div>
     </div>
     <p class="not">I det färdiga förslaget fylls alla tjänster och priser i.</p>
   </div>
 </section>
 
-<section id="tider" class="svart">
+<section id="tider" style="padding-top:0">
   <div class="wrap tva">
-    <div>
+    <div class="ruta">
       <h2>Öppettider</h2>
       <p class="under">Ring för att boka tid. Öppettiderna fylls i på den färdiga sidan.</p>
       <table class="tider" id="tidtabell">
@@ -146,7 +140,7 @@
         <tr data-dag="8"><td>Helger</td><td>Fylls i</td></tr>
       </table>
     </div>
-    <div>
+    <div class="ruta">
       <h2>Hitta hit</h2>
       <p class="under">På Volgsjövägen i Vilhelmina.</p>
       <div class="info-kort">
@@ -157,10 +151,9 @@
   </div>
 </section>
 
-<section id="omdomen">
+<section id="omdomen" style="padding-top:0">
   <div class="wrap">
-    <h2>Vad kunderna säger</h2>
-    <p class="under">Omdömen från Google.</p>
+    <div class="rubrik"><h2>Vad kunderna säger</h2><p class="under">4,3 av 5 från 13 omdömen på Google.</p></div>
     <div class="omdomen">
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Jättetrevlig och proffsig frisörska. Äntligen nån som gav förslag och förstod hur jag vill få håret färgat.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Mycket trevlig frisering och jättebra frisörer, känns alltid lika bra att komma dit!&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>

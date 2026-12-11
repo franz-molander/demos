@@ -8,82 +8,91 @@
 <meta name="description" content="Stig Lundmarks Herrsalong på Verkstadsgatan 5 i Umeå. Herrfrisering i en trivsam ateljé. Ring och boka tid.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Roboto+Slab:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Playfair+Display:ital,wght@0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  :root{--rod:#c8102e;--rod2:#9f0d24;--gron:#0f7b3f;--gradde:#fff8ec;--text:#2b2b2b;--mjuk:#6b6b6b;--linje:#eadfcf}
+  :root{--mork:#1b1a18;--massing:#c39b5c;--rod:#9b2c2c;--papper:#f3ecdf;--mjuk:#8a8172}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--gradde);color:var(--text);line-height:1.6}
-  h2,h3{font-family:"Roboto Slab",Georgia,serif}
-  .logo,.hero h1{font-family:Lobster,"Brush Script MT",cursive;font-weight:400}
+  body{font-family:"Source Sans 3",system-ui,sans-serif;background:var(--papper);color:var(--mork);line-height:1.65;font-size:17px}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif}
   a{color:inherit}
-  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
   .forslag{background:#fde68a;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
-  .rutor{height:16px;background:repeating-conic-gradient(var(--rod) 0 25%,#fff 0 50%) 0 0/16px 16px}
+  .stang{height:14px;background:repeating-linear-gradient(-45deg,var(--rod) 0 14px,var(--papper) 14px 28px,#1e3a5f 28px 42px,var(--papper) 42px 56px)}
 
-  header.top{background:#fff}
-  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-  .logo{font-size:32px;color:var(--rod);text-decoration:none}
-  .logo span{color:var(--gron)}
-  nav a{text-decoration:none;margin-left:20px;font-weight:600;color:var(--text)}
-  nav a:hover{color:var(--rod)}
-  @media(max-width:640px){nav .dold-mobil{display:none}}
+  header.top{background:var(--mork);color:var(--papper)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .logo{font-family:Oswald,sans-serif;font-size:22px;letter-spacing:3px;text-transform:uppercase;text-decoration:none}
+  .logo span{color:var(--massing)}
+  nav a{font-family:Oswald,sans-serif;text-decoration:none;margin-left:22px;font-size:14px;letter-spacing:2px;text-transform:uppercase;opacity:.85}
+  nav a:hover{color:var(--massing);opacity:1}
+  @media(max-width:640px){nav .dold-mobil{display:none} nav a{margin-left:12px}}
 
-  .hero{background:var(--rod);color:#fff;text-align:center;padding:70px 0 76px}
-  .betyg{font-size:15px;opacity:.95}
-  .stjarnor{color:#fde047;letter-spacing:2px}
-  .hero h1{font-size:clamp(44px,8vw,78px);line-height:1.1;margin:14px 0}
-  .hero h1 em{font-style:normal;color:#fde047}
-  .lead{max-width:600px;margin:0 auto;font-size:18px;opacity:.95}
-  .knappar{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
-  .knapp{display:inline-flex;align-items:center;gap:8px;padding:15px 26px;border-radius:8px;font-weight:800;text-decoration:none;font-size:17px}
-  .knapp.primar{background:#fff;color:var(--rod)}
-  .knapp.primar:hover{background:#fde047}
-  .knapp.sekundar{border:2px solid #fff;color:#fff}
-  .idag{margin-top:20px;font-size:15px}
-  .prick{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  .hero{background:var(--mork);color:var(--papper);padding:70px 0 90px;text-align:center;position:relative}
+  .emblem{width:150px;height:150px;margin:0 auto 28px;border:2px solid var(--massing);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;outline:1px solid var(--massing);outline-offset:6px}
+  .emblem svg{width:52px;height:52px;stroke:var(--massing);fill:none;stroke-width:1.3;stroke-linecap:round}
+  .emblem small{font-family:Oswald,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--massing);margin-top:6px}
+  .hero h1{font-size:clamp(44px,8vw,86px);line-height:1;letter-spacing:-.5px}
+  .hero h1 em{display:block;font-weight:400;font-style:italic;color:var(--massing);font-size:.6em;margin-top:8px}
+  .lead{max-width:560px;margin:22px auto 0;opacity:.8}
+  .knappar{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:32px}
+  .knapp{display:inline-flex;align-items:center;gap:8px;padding:15px 28px;font-family:Oswald,sans-serif;letter-spacing:2px;text-transform:uppercase;font-size:15px;text-decoration:none;border:2px solid var(--massing)}
+  .knapp.primar{background:var(--massing);color:var(--mork)}
+  .knapp.sekundar{color:var(--papper)}
+  .idag{margin-top:20px;font-size:14px;opacity:.85}
+  .prick{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:middle}
+  .betyg-rad{margin-top:30px;font-family:Oswald,sans-serif;letter-spacing:2px;text-transform:uppercase;font-size:13px;color:var(--massing)}
+  .stjarnor{color:var(--massing);letter-spacing:2px}
 
-  section{padding:66px 0}
-  h2{font-size:clamp(28px,4vw,38px);text-align:center;color:var(--rod)}
-  .under{text-align:center;color:var(--mjuk);margin:6px 0 34px}
+  section{padding:80px 0}
+  .rubrik{text-align:center;margin-bottom:40px}
+  .rubrik small{font-family:Oswald,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--rod);font-size:13px}
+  h2{font-size:clamp(34px,5vw,50px);line-height:1.1;margin-top:6px}
+  .under{color:var(--mjuk);margin-top:6px}
 
-  .steg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
-  @media(max-width:700px){.steg{grid-template-columns:1fr}}
-  .steg div{background:#fff;border-radius:14px;padding:26px;text-align:center;border:1px solid var(--linje)}
-  .steg div:before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;background:var(--gron);color:#fff;font-family:"Roboto Slab",serif;font-weight:700;font-size:22px}
-  .steg h3{font-size:19px;margin-bottom:4px}
-  .steg p{color:var(--mjuk);font-size:15px}
+  .prislista{max-width:680px;margin:0 auto;background:#fff;border:1px solid #d9cfbd;padding:40px 44px;box-shadow:8px 8px 0 var(--mork)}
+  @media(max-width:560px){.prislista{padding:28px 22px}}
+  .prislista ul{list-style:none}
+  .prislista li{padding:16px 0;border-bottom:1px dashed #cfc4b0}
+  .prislista li:last-child{border:0}
+  .rad1{display:flex;align-items:baseline;gap:10px}
+  .rad1 .namn{font-family:Oswald,sans-serif;font-size:21px;letter-spacing:1.5px;text-transform:uppercase}
+  .rad1 .linje{flex:1;border-bottom:2px dotted #b9ad97;transform:translateY(-5px)}
+  .rad1 .pris{font-family:Oswald,sans-serif;color:var(--rod);white-space:nowrap}
+  .prislista p{color:var(--mjuk);font-size:15px}
+  .not{text-align:center;margin-top:30px;font-size:14px;color:var(--mjuk)}
 
-  .meny{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-  .ratt{background:#fff;border-radius:14px;padding:24px;border-top:6px solid var(--rod);box-shadow:0 6px 18px -12px rgba(0,0,0,.3)}
-  .ratt .tag{font-size:12px;font-weight:700;color:var(--gron);text-transform:uppercase;letter-spacing:1px}
-  .ratt h3{font-size:22px;margin:6px 0}
-  .ratt p{color:var(--mjuk)}
-  .ratt .pris{margin-top:12px;color:var(--rod);font-weight:700}
-  .not{text-align:center;margin-top:18px;font-size:14px;color:var(--mjuk)}
+  .steg-sek{background:var(--mork);color:var(--papper)}
+  .steg-sek .under{color:rgba(255,255,255,.6)}
+  .steg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+  @media(max-width:720px){.steg{grid-template-columns:1fr}}
+  .steg div{border:1px solid rgba(255,255,255,.18);padding:30px 24px;text-align:center;counter-increment:s}
+  .steg div::before{content:counter(s);display:block;font-family:"Playfair Display",serif;font-style:italic;font-size:44px;color:var(--massing);line-height:1;margin-bottom:10px}
+  .steg h3{font-family:Oswald,sans-serif;font-weight:400;letter-spacing:2px;text-transform:uppercase;font-size:19px}
+  .steg p{opacity:.7;font-size:15px}
 
-  .tva{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .tva{display:grid;grid-template-columns:1fr 1fr;gap:28px}
   @media(max-width:760px){.tva{grid-template-columns:1fr}}
-  .tva h2,.tva .under{text-align:left}
-  .ruta{background:#fff;border-radius:14px;padding:28px;border:1px solid var(--linje)}
-  table.tider{width:100%;border-collapse:collapse}
-  table.tider td{padding:10px 0;border-bottom:1px dashed var(--linje)}
-  table.tider td:last-child{text-align:right;font-weight:600}
-  table.tider tr.nu td{color:var(--rod);font-weight:800}
-  .info-kort .rad{display:flex;gap:12px;padding:10px 0}
+  .ruta{border:2px solid var(--mork);padding:32px;background:#fff}
+  .ruta h2{font-size:34px}
+  table.tider{width:100%;border-collapse:collapse;margin-top:16px}
+  table.tider td{padding:10px 0;border-bottom:1px dashed #cfc4b0}
+  table.tider td:last-child{text-align:right}
+  table.tider tr.nu td{color:var(--rod);font-weight:600}
+  .info-kort .rad{display:flex;gap:12px;padding:12px 0}
   .ikon{width:24px}
-  .info-kort small{display:block;color:var(--mjuk);font-size:13px}
-  .info-kort a{color:var(--rod);font-weight:700;text-decoration:none}
+  .info-kort small{display:block;font-family:Oswald,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--mjuk);font-size:12px}
+  .info-kort a{color:var(--rod);font-weight:600;text-decoration:none}
 
-  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-  blockquote{background:#fff;border-radius:14px;padding:24px;border:2px solid var(--linje);font-size:17px}
-  blockquote .stjarnor{display:block;color:var(--rod);margin-bottom:8px}
-  blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:13px;color:var(--mjuk)}
+  .omdomen{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  blockquote{background:#fff;border-left:4px solid var(--rod);padding:26px;font-family:"Playfair Display",serif;font-style:italic;font-size:21px;line-height:1.45}
+  blockquote .stjarnor{display:block;font-style:normal;font-family:Oswald,sans-serif;font-size:14px;color:var(--rod);margin-bottom:8px}
+  blockquote cite{display:block;font-family:Oswald,sans-serif;font-style:normal;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mjuk);margin-top:12px}
 
-  footer{background:var(--gron);color:#d1fae5;padding:30px 0;text-align:center;font-size:14px}
-  footer b{color:#fff}
+  footer{background:var(--mork);color:rgba(255,255,255,.7);padding:34px 0;text-align:center;font-size:14px}
+  footer b{color:var(--massing);font-family:Oswald,sans-serif;letter-spacing:2px;text-transform:uppercase;font-weight:400}
   .ring-flyt{display:none}
-  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;background:var(--rod)!important;color:#fff!important;box-shadow:0 8px 24px rgba(0,0,0,.25)}footer{padding-bottom:90px}}
+  @media(max-width:640px){.ring-flyt{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:20;box-shadow:0 10px 24px rgba(0,0,0,.35)}footer{padding-bottom:96px}}
 </style>
 </head>
 <body>
@@ -92,62 +101,47 @@
 <header class="top">
   <div class="wrap">
     <a href="#" class="logo">Stig Lundmarks <span>Herrsalong</span></a>
-    <nav><a href="#meny">Tjänster</a><a href="#tider">Öppettider</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
+    <nav><a href="#tjanster">Prislista</a><a href="#tider">Hitta hit</a><a href="#omdomen" class="dold-mobil">Omdömen</a></nav>
   </div>
 </header>
-<div class="rutor"></div>
+<div class="stang"></div>
 
 <section class="hero">
   <div class="wrap">
-    <span class="betyg"><span class="stjarnor">★★★★★</span> 4,8 av 5 · 5 omdömen på Google</span>
-    <h1>Herrfrisör <em>på Teg</em></h1>
+    <div class="emblem"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg><small>Herrfrisör</small></div>
+    <h1>Herrfrisör <em>på Teg i Umeå</em></h1>
     <p class="lead">Klassisk herrfrisering i en trivsam ateljé på Verkstadsgatan, med duktig och trevlig personal. Ring och boka en tid.</p>
     <div class="knappar">
       <a class="knapp primar" href="tel:+4690121266">📞 Ring och boka tid</a>
       <a class="knapp sekundar" href="https://www.google.com/maps/search/?api=1&query=Stig%20Lundmarks%20Herrsalong%20Verkstadsgatan%205%20904%2032%20Ume%C3%A5" target="_blank" rel="noopener">Hitta hit</a>
     </div>
     <p class="idag" id="idag"></p>
+    <p class="betyg-rad"><span class="stjarnor">★★★★★</span> 4,8 av 5 · 5 omdömen på Google</p>
   </div>
 </section>
-<div class="rutor"></div>
+<div class="stang"></div>
 
-<section>
+<section id="tjanster">
   <div class="wrap">
-    <h2>Så bokar du</h2>
-    <p class="under">Enkelt, varje gång.</p>
+    <div class="rubrik"><small>Prislista</small><h2>Våra tjänster</h2><p class="under">Herrfrisering som den ska vara.</p></div>
+    <div class="prislista">
+      <ul>
+        <li><div class="rad1"><span class="namn">Herrklippning</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Klassisk klippning hos en riktig herrfrisör.</p></li>
+        <li><div class="rad1"><span class="namn">Övriga tjänster</span><span class="linje"></span><span class="pris">Pris: fylls i</span></div><p>Hela prislistan fylls i tillsammans med salongen.</p></li>
+      </ul>
+    </div>
+    <p class="not">I det färdiga förslaget fylls alla tjänster och priser i.</p>
+  </div>
+</section>
+
+<section class="steg-sek">
+  <div class="wrap">
+    <div class="rubrik"><h2>Så bokar du</h2><p class="under">Enkelt, varje gång.</p></div>
     <div class="steg">
       <div><h3>Ring oss</h3><p>Säg när det passar dig.</p></div>
       <div><h3>Kom in</h3><p>Slå dig ner i vår trivsamma ateljé.</p></div>
       <div><h3>Gå nyklippt</h3><p>Lämna salongen nöjd och fräsch.</p></div>
     </div>
-  </div>
-</section>
-
-<section id="meny" style="background:#fff">
-  <div class="wrap">
-    <h2>Våra tjänster</h2>
-    <p class="under">Herrfrisering som den ska vara.</p>
-    <div class="meny">
-      <div class="ratt">
-        <span class="tag">Herr</span>
-        <h3>Herrklippning</h3>
-        <p>Klassisk klippning hos en riktig herrfrisör.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Ateljé</span>
-        <h3>Trivsam miljö</h3>
-        <p>En lugn och trivsam ateljé där du kan koppla av.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-      <div class="ratt">
-        <span class="tag">Boka</span>
-        <h3>Tidsbokning</h3>
-        <p>Ring och boka en tid som passar dig.</p>
-        <p class="pris">Pris: fylls i</p>
-      </div>
-    </div>
-    <p class="not">I det färdiga förslaget fylls alla tjänster och priser i.</p>
   </div>
 </section>
 
@@ -172,19 +166,17 @@
   </div>
 </section>
 
-<section id="omdomen" style="background:#fff">
+<section id="omdomen" style="padding-top:0">
   <div class="wrap">
-    <h2>Vad kunderna säger</h2>
-    <p class="under">4,8 av 5 från 5 omdömen på Google.</p>
+    <div class="rubrik"><small>Omdömen</small><h2>Vad kunderna säger</h2></div>
     <div class="omdomen">
       <blockquote><span class="stjarnor">★★★★★</span>&quot;Trivsam ateljé med duktig och trevlig personal.&quot;<cite>Omd&ouml;me p&aring; Google</cite></blockquote>
     </div>
   </div>
 </section>
 
-<div class="rutor"></div>
 <footer>
-  <div class="wrap"><b>Stig Lundmarks Herrsalong</b> · Verkstadsgatan 5, 904 32 Umeå &middot; <a href="tel:+4690121266">090-12 12 66</a><br>Förslag på ny hemsida</div>
+  <div class="wrap"><b>Stig Lundmarks Herrsalong</b><br>Verkstadsgatan 5, 904 32 Umeå &middot; <a href="tel:+4690121266">090-12 12 66</a><br>Förslag på ny hemsida</div>
 </footer>
 <a class="knapp primar ring-flyt" href="tel:+4690121266">📞 Ring och boka tid</a>
 <script>
